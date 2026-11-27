@@ -1,5 +1,34 @@
 # Poznań Main Station Survival Guide
 
+Status: aktywny · Etap szczegółowego mapowania · Aktualizacja kierunku: 2026-11-27
+
+## Obowiązujący kierunek projektu
+
+Projekt rozwijamy jako stronę internetową dostępną na telefonie, bez wymaganej instalacji aplikacji. Na obecnym etapie priorytetem jest szczegółowa, czytelna i ciekawa mapa informacyjna dworca i kompleksu Avenida. Nawigacja nie jest teraz celem ani warunkiem publikacji.
+
+Hosting docelowy na ten etap: GitHub Pages. Jest to decyzja o kierunku; ten zapis nie oznacza, że wdrożenie zostało już wykonane. Opcjonalna możliwość dodania strony do ekranu głównego (PWA) jest kolejnym krokiem, a nie wymogiem pierwszej wersji.
+
+### Najbliższa kolejność prac
+
+1. Uzupełniać i weryfikować geometrię, poziomy, oznaczenia i informacje na mapie; zadbać o wygodę na telefonie oraz szybkie ładowanie.
+2. Przygotować publikację istniejącej strony na GitHub Pages i sprawdzić działanie mapy oraz zasobów pod adresem projektu.
+3. Dodać prostą możliwość przekazania feedbacku: zgłoszenie błędu mapy, błędnej informacji lub propozycji poprawki. Sposób przyjmowania zgłoszeń pozostaje do wyboru.
+4. Rozwijać mapę iteracyjnie na podstawie obserwacji i zgłoszeń użytkowników.
+5. W dalszej kolejności rozważyć rozbudowę wyszukiwania oraz punkty informacyjne i orientacyjne z przydatnymi opisami. Zakres i kolejność tych dodatków pozostają otwarte.
+6. Opcjonalnie dodać PWA. Ewentualna nawigacja wymaga osobnej decyzji; może okazać się zbędna.
+
+### Poza obecnym zakresem
+
+Nie rozwijamy teraz wyznaczania tras, prowadzenia krok po kroku, automatycznej lokalizacji wewnątrz budynków ani skanowania biletów. Istniejące demonstracje tych funkcji nie wyznaczają bieżących priorytetów. Niniejsza decyzja nie oznacza automatycznego usunięcia dotychczasowego kodu.
+
+### Dotarcie do użytkowników
+
+Główne użycie: na miejscu, na telefonie, po otwarciu linku z internetu lub kodu QR. Planowane kanały dotarcia to kody QR oraz media społecznościowe, w tym Instagram i udostępnianie projektu jako ciekawostki. Pierwsze użycie nie wymaga konta ani instalacji.
+
+## Wcześniejsze założenia i historia
+
+Poniższe zapisy zachowano jako historię. W razie sprzeczności obowiązuje aktualizacja z 27 listopada 2026 powyżej.
+
 Status: aktywny · Założenia produktu v0.2 · 2026-11-01
 
 ## Aktualizacja priorytetów
