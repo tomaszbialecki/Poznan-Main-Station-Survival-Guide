@@ -11,7 +11,8 @@ function drawUnitLabels(){
   let x=b.x+b.width/2,y=b.y+b.height/2;
   // Concave units need an interior anchor rather than their bounding-box centre.
   if(el.isPointInFill){const point=new DOMPoint(x,y);if(!el.isPointInFill(point)){let best=null;for(let iy=1;iy<10;iy++)for(let ix=1;ix<10;ix++){const q=new DOMPoint(b.x+b.width*ix/10,b.y+b.height*iy/10);if(el.isPointInFill(q)){const d=(q.x-x)**2+(q.y-y)**2;if(!best||d<best.d)best={x:q.x,y:q.y,d}}}if(!best)continue;x=best.x;y=best.y}}
-  const p=[.4532*x-.08654*y+174.32,.0992*x+.4282*y+213.85];if(level<2&&insidePolygon(p,bus))continue;
+  const anchor=mallFloorMatrices[level].transformPoint({x,y});
+  const p=[anchor.x,anchor.y];if(level<2&&insidePolygon(p,bus))continue;
   const selected=id===mallSelected,name=mallNames[id],width=name.length*font*.56+font,height=font*1.5;
   if(!selected&&(Math.sqrt(area)*.44*zoom<18||b.width*.45*zoom<Math.min(name.length*5,65)))continue;
   const rect=[p[0]-width/2,p[1]-height/2,p[0]+width/2,p[1]+height/2];
