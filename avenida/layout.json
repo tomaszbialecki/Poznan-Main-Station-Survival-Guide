@@ -1,5 +1,5 @@
 {
-  "version": 14,
+  "version": 15,
   "method": "source_affine_no_icon_deformation",
   "sourceDate": "2026-12-17",
   "metricSurvey": false,
@@ -1437,7 +1437,7 @@
   ],
   "busDoor": [
     930.42,
-    323.539
+    277.0
   ],
   "validation": [
     {
@@ -1458,5 +1458,28 @@
       "affineOnly": true,
       "straightWalls": true
     }
-  ]
+  ],
+  "busTerminal": {
+    "id": "bus-terminal",
+    "level": 0,
+    "bounds": [
+      893.848,
+      247.52,
+      36.572,
+      54.133
+    ],
+    "entrance": [
+      930.42,
+      277.0
+    ],
+    "nearbyBays": [
+      3,
+      4
+    ],
+    "positionStatus": "approximate_photo_and_user_reference",
+    "sourcePhotos": [
+      "IMG_20261217_152103868.jpg",
+      "IMG_20261217_152805408.jpg"
+    ]
+  }
 }
