@@ -2,11 +2,11 @@
 
 Interaktywna mapa Poznania Głównego inspirowana mapami z gier. Projektujemy dla osoby, która pierwszy raz jest na dworcu, ma kilka minut do odjazdu i nie zna jego układu ani języka polskiego.
 
-Aktualizacja mapy 12: 28.12.2026, na podstawie zdjęć tablicy Avenidy z 17.12.2026. Kod źródłowy jest na `main`; pliki publikowane przez GitHub Pages na `gh-pages`. Starszy podgląd Sites jest osobnym wdrożeniem.
+Aktualizacja mapy 13: 28.12.2026, na podstawie zdjęć tablicy Avenidy z 17.12.2026. Kod źródłowy jest na `main`; pliki publikowane przez GitHub Pages na `gh-pages`. Starszy podgląd Sites jest osobnym wdrożeniem.
 
 ## Dopasowanie poziomów
 
-Wersja 12 dodaje stałe oznaczenia powiązanych schodów i wind oraz zachowuje ich wybór po przełączeniu piętra. Usuwa żółte strzałki kierunkowe. Geometria wszystkich lokali i przejść pozostaje identyczna z wersją 11; pozycje ikon wynikają z rzutu danej kondygnacji. Powiązania między piętrami pozostają orientacyjne.
+Wersja 13 ujednolica obrys Avenidy również na −1, rozróżnia tunel od nadziemnego tła i wyróżnia jezdnie Mostu Dworcowego na +1. Legenda opisuje aktywny poziom i przygaszone elementy innych kondygnacji. Układ wnętrz pozostaje bez zmian.
 
 ## Aktualizacja według zdjęć
 
