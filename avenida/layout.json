@@ -1,0 +1,1173 @@
+{
+  "version": 8,
+  "method": "schematic_landmark_registration",
+  "sourceDate": "2026-12-17",
+  "metricSurvey": false,
+  "masterBounds": [
+    84.42,
+    930.42,
+    205.74,
+    406.46
+  ],
+  "cores": {
+    "escalator-centre": {
+      "type": "escalator",
+      "at": [
+        490.215,
+        343.095
+      ],
+      "floors": {
+        "0": [
+          530.355,
+          331.145
+        ],
+        "1": [
+          490.215,
+          343.095
+        ],
+        "2": [
+          501.955,
+          346.625
+        ]
+      }
+    },
+    "escalator-east": {
+      "type": "escalator",
+      "at": [
+        810.555,
+        327.415
+      ],
+      "floors": {
+        "0": [
+          867.145,
+          342.065
+        ],
+        "1": [
+          810.555,
+          327.415
+        ],
+        "2": [
+          812.705,
+          340.955
+        ]
+      }
+    },
+    "escalator-west": {
+      "type": "escalator",
+      "at": [
+        261.325,
+        297.295
+      ],
+      "floors": {
+        "1": [
+          261.325,
+          297.295
+        ],
+        "2": [
+          269.075,
+          306.825
+        ]
+      }
+    },
+    "lift-front-centre": {
+      "type": "lift",
+      "at": [
+        465.095,
+        391.155
+      ],
+      "floors": {
+        "0": [
+          521.512,
+          388.028
+        ],
+        "1": [
+          465.095,
+          391.155
+        ],
+        "2": [
+          470.405,
+          404.315
+        ]
+      }
+    },
+    "lift-front-east": {
+      "type": "lift",
+      "at": [
+        802.205,
+        391.155
+      ],
+      "floors": {
+        "0": [
+          869.335,
+          391.795
+        ],
+        "1": [
+          802.205,
+          391.155
+        ],
+        "2": [
+          816.295,
+          400.665
+        ]
+      }
+    },
+    "lift-north-centre": {
+      "type": "lift",
+      "at": [
+        503.315,
+        217.385
+      ],
+      "floors": {
+        "1": [
+          503.315,
+          217.385
+        ],
+        "2": [
+          471.535,
+          220.355
+        ]
+      }
+    },
+    "lift-north-east": {
+      "type": "lift",
+      "at": [
+        736.305,
+        217.385
+      ],
+      "floors": {
+        "1": [
+          736.305,
+          217.385
+        ],
+        "2": [
+          758.185,
+          226.355
+        ]
+      }
+    }
+  },
+  "facilities": {
+    "0": [
+      {
+        "id": "escalator-centre",
+        "type": "escalator",
+        "x": 490.215,
+        "y": 343.095,
+        "levels": [
+          0,
+          1,
+          2
+        ],
+        "status": "schematic_correspondence"
+      },
+      {
+        "id": "escalator-east",
+        "type": "escalator",
+        "x": 810.555,
+        "y": 327.415,
+        "levels": [
+          0,
+          1,
+          2
+        ],
+        "status": "schematic_correspondence"
+      },
+      {
+        "id": "lift-front-centre",
+        "type": "lift",
+        "x": 465.095,
+        "y": 391.155,
+        "levels": [
+          0,
+          1,
+          2
+        ],
+        "status": "schematic_correspondence"
+      },
+      {
+        "id": "lift-front-east",
+        "type": "lift",
+        "x": 802.205,
+        "y": 391.155,
+        "levels": [
+          0,
+          1,
+          2
+        ],
+        "status": "schematic_correspondence"
+      },
+      {
+        "id": "parking-escalator",
+        "type": "escalator",
+        "x": 380.077,
+        "y": 305.231,
+        "levels": [
+          0
+        ],
+        "status": "floor_plan_only"
+      },
+      {
+        "id": "parking-stairs",
+        "type": "stairs",
+        "x": 348.405,
+        "y": 294.716,
+        "levels": [
+          0
+        ],
+        "status": "floor_plan_only"
+      },
+      {
+        "id": "wc-east",
+        "type": "wc",
+        "x": 801.3,
+        "y": 241.238,
+        "levels": [
+          0
+        ],
+        "status": "floor_plan_only"
+      },
+      {
+        "id": "atm-0",
+        "type": "atm",
+        "x": 487.88,
+        "y": 364.301,
+        "levels": [
+          0
+        ],
+        "status": "floor_plan_only"
+      },
+      {
+        "id": "atm-1",
+        "type": "atm",
+        "x": 769.459,
+        "y": 381.573,
+        "levels": [
+          0
+        ],
+        "status": "floor_plan_only"
+      }
+    ],
+    "1": [
+      {
+        "id": "escalator-centre",
+        "type": "escalator",
+        "x": 490.215,
+        "y": 343.095,
+        "levels": [
+          0,
+          1,
+          2
+        ],
+        "status": "schematic_correspondence"
+      },
+      {
+        "id": "escalator-east",
+        "type": "escalator",
+        "x": 810.555,
+        "y": 327.415,
+        "levels": [
+          0,
+          1,
+          2
+        ],
+        "status": "schematic_correspondence"
+      },
+      {
+        "id": "escalator-west",
+        "type": "escalator",
+        "x": 261.325,
+        "y": 297.295,
+        "levels": [
+          1,
+          2
+        ],
+        "status": "schematic_correspondence"
+      },
+      {
+        "id": "lift-front-centre",
+        "type": "lift",
+        "x": 465.095,
+        "y": 391.155,
+        "levels": [
+          0,
+          1,
+          2
+        ],
+        "status": "schematic_correspondence"
+      },
+      {
+        "id": "lift-front-east",
+        "type": "lift",
+        "x": 802.205,
+        "y": 391.155,
+        "levels": [
+          0,
+          1,
+          2
+        ],
+        "status": "schematic_correspondence"
+      },
+      {
+        "id": "lift-north-centre",
+        "type": "lift",
+        "x": 503.315,
+        "y": 217.385,
+        "levels": [
+          1,
+          2
+        ],
+        "status": "schematic_correspondence"
+      },
+      {
+        "id": "lift-north-east",
+        "type": "lift",
+        "x": 736.305,
+        "y": 217.385,
+        "levels": [
+          1,
+          2
+        ],
+        "status": "schematic_correspondence"
+      },
+      {
+        "id": "lift-west",
+        "type": "lift",
+        "x": 279.0,
+        "y": 280.0,
+        "levels": [
+          1
+        ],
+        "status": "floor_plan_only"
+      },
+      {
+        "id": "wc-centre",
+        "type": "wc",
+        "x": 441.57,
+        "y": 217.435,
+        "levels": [
+          1
+        ],
+        "status": "floor_plan_only"
+      },
+      {
+        "id": "stairs-north-centre",
+        "type": "stairs",
+        "x": 472.645,
+        "y": 217.385,
+        "levels": [
+          1
+        ],
+        "status": "floor_plan_only"
+      },
+      {
+        "id": "stairs-north-east",
+        "type": "stairs",
+        "x": 767.5,
+        "y": 217.385,
+        "levels": [
+          1
+        ],
+        "status": "floor_plan_only"
+      },
+      {
+        "id": "atm-0",
+        "type": "atm",
+        "x": 479.0,
+        "y": 219.0,
+        "levels": [
+          1
+        ],
+        "status": "floor_plan_only"
+      },
+      {
+        "id": "atm-1",
+        "type": "atm",
+        "x": 740.0,
+        "y": 315.0,
+        "levels": [
+          1
+        ],
+        "status": "floor_plan_only"
+      }
+    ],
+    "2": [
+      {
+        "id": "escalator-centre",
+        "type": "escalator",
+        "x": 490.215,
+        "y": 343.095,
+        "levels": [
+          0,
+          1,
+          2
+        ],
+        "status": "schematic_correspondence"
+      },
+      {
+        "id": "escalator-east",
+        "type": "escalator",
+        "x": 810.555,
+        "y": 327.415,
+        "levels": [
+          0,
+          1,
+          2
+        ],
+        "status": "schematic_correspondence"
+      },
+      {
+        "id": "escalator-west",
+        "type": "escalator",
+        "x": 261.325,
+        "y": 297.295,
+        "levels": [
+          1,
+          2
+        ],
+        "status": "schematic_correspondence"
+      },
+      {
+        "id": "lift-front-centre",
+        "type": "lift",
+        "x": 465.095,
+        "y": 391.155,
+        "levels": [
+          0,
+          1,
+          2
+        ],
+        "status": "schematic_correspondence"
+      },
+      {
+        "id": "lift-front-east",
+        "type": "lift",
+        "x": 802.205,
+        "y": 391.155,
+        "levels": [
+          0,
+          1,
+          2
+        ],
+        "status": "schematic_correspondence"
+      },
+      {
+        "id": "lift-north-centre",
+        "type": "lift",
+        "x": 503.315,
+        "y": 217.385,
+        "levels": [
+          1,
+          2
+        ],
+        "status": "schematic_correspondence"
+      },
+      {
+        "id": "lift-north-east",
+        "type": "lift",
+        "x": 736.305,
+        "y": 217.385,
+        "levels": [
+          1,
+          2
+        ],
+        "status": "schematic_correspondence"
+      },
+      {
+        "id": "lift-west",
+        "type": "lift",
+        "x": 309.987,
+        "y": 281.594,
+        "levels": [
+          2
+        ],
+        "status": "floor_plan_only"
+      },
+      {
+        "id": "wc-centre",
+        "type": "wc",
+        "x": 478.222,
+        "y": 217.581,
+        "levels": [
+          2
+        ],
+        "status": "floor_plan_only"
+      },
+      {
+        "id": "wc-east",
+        "type": "wc",
+        "x": 797.575,
+        "y": 216.487,
+        "levels": [
+          2
+        ],
+        "status": "floor_plan_only"
+      },
+      {
+        "id": "stairs-north-centre",
+        "type": "stairs",
+        "x": 507.661,
+        "y": 217.279,
+        "levels": [
+          2
+        ],
+        "status": "floor_plan_only"
+      },
+      {
+        "id": "stairs-north-east",
+        "type": "stairs",
+        "x": 762.027,
+        "y": 216.334,
+        "levels": [
+          2
+        ],
+        "status": "floor_plan_only"
+      },
+      {
+        "id": "atm-0",
+        "type": "atm",
+        "x": 506.736,
+        "y": 225.043,
+        "levels": [
+          2
+        ],
+        "status": "floor_plan_only"
+      }
+    ]
+  },
+  "units": {
+    "p1013-1": {
+      "code": "001"
+    },
+    "p1013-2": {
+      "code": "002"
+    },
+    "p1013-3": {
+      "code": "003"
+    },
+    "p1013-4": {
+      "code": "004"
+    },
+    "p1013-5": {
+      "code": "005"
+    },
+    "p1013-6": {
+      "code": "006"
+    },
+    "p1013-7": {
+      "code": "007"
+    },
+    "p1013-8": {
+      "code": "008"
+    },
+    "p1013-9": {
+      "code": "009"
+    },
+    "p1013-10": {
+      "code": "010"
+    },
+    "p1013-12": {
+      "code": "013"
+    },
+    "p1013-13": {
+      "code": "014"
+    },
+    "p1013-14": {
+      "code": "015"
+    },
+    "p1013-15": {
+      "code": "016"
+    },
+    "p1013-16": {
+      "code": "017"
+    },
+    "p1013-17": {
+      "code": "018"
+    },
+    "p1013-18": {
+      "code": "019"
+    },
+    "p1013-19": {
+      "code": "020"
+    },
+    "p1013-21": {
+      "code": "021"
+    },
+    "p1013-22": {
+      "code": "022"
+    },
+    "p1013-23": {
+      "code": "023"
+    },
+    "p1013-24": {
+      "code": "024"
+    },
+    "p1013-25": {
+      "code": "025"
+    },
+    "p1013-26": {
+      "code": "026"
+    },
+    "p1013-28": {
+      "code": "028"
+    },
+    "p1013-29": {
+      "code": "029"
+    },
+    "p1013-30": {
+      "code": "030"
+    },
+    "p1013-31": {
+      "code": "031"
+    },
+    "p1013-32": {
+      "code": "032"
+    },
+    "p1013-33": {
+      "code": "033"
+    },
+    "p1013-34": {
+      "code": "034"
+    },
+    "p1013-35": {
+      "code": "035"
+    },
+    "p1013-36": {
+      "code": "035a"
+    },
+    "p1013-37": {
+      "code": "036"
+    },
+    "p1013-38": {
+      "code": "037"
+    },
+    "p1013-39": {
+      "code": "038"
+    },
+    "p1013-40": {
+      "code": "039"
+    },
+    "p1013-41": {
+      "code": "040"
+    },
+    "p1013-42": {
+      "code": "041"
+    },
+    "p1013-43": {
+      "code": "042"
+    },
+    "p1013-44": {
+      "code": "043"
+    },
+    "p1013-45": {
+      "code": "044"
+    },
+    "p1013-46": {
+      "code": "045"
+    },
+    "p1013-47": {
+      "code": "046"
+    },
+    "p1013-49": {
+      "code": "047"
+    },
+    "p1013-55": {
+      "code": "0A"
+    },
+    "p1013-54": {
+      "code": "0B"
+    },
+    "p1013-53": {
+      "code": "0D"
+    },
+    "p1013-63": {
+      "code": "0E"
+    },
+    "p1013-70": {
+      "code": "0F"
+    },
+    "p1013-68": {
+      "code": "0H"
+    },
+    "p1013-71": {
+      "code": "0I"
+    },
+    "p1013-64": {
+      "code": "0J"
+    },
+    "p1013-69": {
+      "code": "0K"
+    },
+    "p1016-1": {
+      "code": "101"
+    },
+    "p1016-2": {
+      "code": "102"
+    },
+    "p1016-3": {
+      "code": "103"
+    },
+    "p1016-4": {
+      "code": "104"
+    },
+    "p1016-5": {
+      "code": "105"
+    },
+    "p1016-6": {
+      "code": "106"
+    },
+    "p1016-130": {
+      "code": "108"
+    },
+    "p1016-135": {
+      "code": "109"
+    },
+    "p1016-10": {
+      "code": "110"
+    },
+    "p1016-11": {
+      "code": "111"
+    },
+    "p1016-12": {
+      "code": "112"
+    },
+    "p1016-15": {
+      "code": "115"
+    },
+    "p1016-18": {
+      "code": "118"
+    },
+    "p1016-19": {
+      "code": "119"
+    },
+    "p1016-24": {
+      "code": "124"
+    },
+    "p1016-25": {
+      "code": "125"
+    },
+    "p1016-26": {
+      "code": "125a"
+    },
+    "p1016-127": {
+      "code": "125b"
+    },
+    "p1016-30": {
+      "code": "132"
+    },
+    "p1016-32": {
+      "code": "133"
+    },
+    "p1016-33": {
+      "code": "135"
+    },
+    "p1016-35": {
+      "code": "137"
+    },
+    "p1016-36": {
+      "code": "138"
+    },
+    "p1016-37": {
+      "code": "139"
+    },
+    "p1016-38": {
+      "code": "140"
+    },
+    "p1016-39": {
+      "code": "141"
+    },
+    "p1016-126": {
+      "code": "143"
+    },
+    "p1016-45": {
+      "code": "144"
+    },
+    "p1016-46": {
+      "code": "147"
+    },
+    "p1016-47": {
+      "code": "148"
+    },
+    "p1016-48": {
+      "code": "149"
+    },
+    "p1016-49": {
+      "code": "150"
+    },
+    "p1016-50": {
+      "code": "151"
+    },
+    "p1016-51": {
+      "code": "152"
+    },
+    "p1016-52": {
+      "code": "153"
+    },
+    "p1016-53": {
+      "code": "154"
+    },
+    "p1016-54": {
+      "code": "155"
+    },
+    "p1016-55": {
+      "code": "156"
+    },
+    "p1016-56": {
+      "code": "157"
+    },
+    "p1016-57": {
+      "code": "157b"
+    },
+    "p1016-124": {
+      "code": "158"
+    },
+    "p1016-60": {
+      "code": "160"
+    },
+    "p1016-62": {
+      "code": "161"
+    },
+    "p1016-63": {
+      "code": "162"
+    },
+    "p1016-64": {
+      "code": "163"
+    },
+    "p1016-65": {
+      "code": "165"
+    },
+    "p1016-67": {
+      "code": "166"
+    },
+    "p1016-68": {
+      "code": "167"
+    },
+    "p1016-69": {
+      "code": "168"
+    },
+    "p1016-70": {
+      "code": "169"
+    },
+    "p1016-71": {
+      "code": "170"
+    },
+    "p1016-73": {
+      "code": "171"
+    },
+    "p1016-118": {
+      "code": "172a"
+    },
+    "p1016-119": {
+      "code": "172b"
+    },
+    "p1016-75": {
+      "code": "173"
+    },
+    "p1016-76": {
+      "code": "174"
+    },
+    "p1016-77": {
+      "code": "175"
+    },
+    "p1016-96": {
+      "code": "194"
+    },
+    "p1016-97": {
+      "code": "195"
+    },
+    "p1016-98": {
+      "code": "196"
+    },
+    "p1016-99": {
+      "code": "197"
+    },
+    "p1016-100": {
+      "code": "198"
+    },
+    "p1016-101": {
+      "code": "199"
+    },
+    "p1016-102": {
+      "code": "199a"
+    },
+    "p1016-104": {
+      "code": "199b"
+    },
+    "p1016-105": {
+      "code": "199c"
+    },
+    "p1016-106": {
+      "code": "199d"
+    },
+    "p1016-107": {
+      "code": "199e"
+    },
+    "p1016-108": {
+      "code": "1A"
+    },
+    "p1016-129": {
+      "code": "1B"
+    },
+    "p1016-132": {
+      "code": "1C"
+    },
+    "p1016-131": {
+      "code": "1D"
+    },
+    "p1016-137": {
+      "code": "1E"
+    },
+    "p1016-112": {
+      "code": "1F"
+    },
+    "p1016-110": {
+      "code": "1G"
+    },
+    "p1016-116": {
+      "code": "1H"
+    },
+    "p1016-128": {
+      "code": "1I"
+    },
+    "p1016-109": {
+      "code": "1J"
+    },
+    "p1016-113": {
+      "code": "1K"
+    },
+    "p1016-138": {
+      "code": "1L"
+    },
+    "p1016-139": {
+      "code": "1M"
+    },
+    "p1019-1": {
+      "code": "202"
+    },
+    "p1019-12": {
+      "code": "214"
+    },
+    "p1019-13": {
+      "code": "215"
+    },
+    "p1019-85": {
+      "code": "218"
+    },
+    "p1019-17": {
+      "code": "221"
+    },
+    "p1019-18": {
+      "code": "222"
+    },
+    "p1019-19": {
+      "code": "225"
+    },
+    "p1019-21": {
+      "code": "226"
+    },
+    "p1019-96": {
+      "code": "229"
+    },
+    "p1019-24": {
+      "code": "230"
+    },
+    "p1019-26": {
+      "code": "232"
+    },
+    "p1019-27": {
+      "code": "233"
+    },
+    "p1019-28": {
+      "code": "234"
+    },
+    "p1019-29": {
+      "code": "235"
+    },
+    "p1019-30": {
+      "code": "236"
+    },
+    "p1019-31": {
+      "code": "237"
+    },
+    "p1019-32": {
+      "code": "238"
+    },
+    "p1019-33": {
+      "code": "239"
+    },
+    "p1019-34": {
+      "code": "240"
+    },
+    "p1019-36": {
+      "code": "242"
+    },
+    "p1019-91": {
+      "code": "244"
+    },
+    "p1019-40": {
+      "code": "246"
+    },
+    "p1019-41": {
+      "code": "247"
+    },
+    "p1019-42": {
+      "code": "248"
+    },
+    "p1019-100": {
+      "code": "250"
+    },
+    "p1019-84": {
+      "code": "251"
+    },
+    "p1019-45": {
+      "code": "252"
+    },
+    "p1019-46": {
+      "code": "253"
+    },
+    "p1019-47": {
+      "code": "254"
+    },
+    "p1019-48": {
+      "code": "255"
+    },
+    "p1019-49": {
+      "code": "256"
+    },
+    "p1019-50": {
+      "code": "257"
+    },
+    "p1019-81": {
+      "code": "258"
+    },
+    "p1019-51": {
+      "code": "259"
+    },
+    "p1019-52": {
+      "code": "260"
+    },
+    "p1019-87": {
+      "code": "264"
+    },
+    "p1019-64": {
+      "code": "271"
+    },
+    "p1019-69": {
+      "code": "280"
+    },
+    "p1019-70": {
+      "code": "281a"
+    },
+    "p1019-89": {
+      "code": "281b"
+    },
+    "p1019-79": {
+      "code": "2A"
+    },
+    "p1019-104": {
+      "code": "2B"
+    },
+    "p1019-105": {
+      "code": "2C"
+    },
+    "p1019-102": {
+      "code": "2D"
+    },
+    "p1019-93": {
+      "code": "2E"
+    }
+  },
+  "portals": {
+    "0": [],
+    "1": [
+      {
+        "id": "station",
+        "x": 905,
+        "y": 205.74,
+        "kind": "station",
+        "label": "Kierunek dworca",
+        "status": "direction_on_board"
+      },
+      {
+        "id": "parking-centre",
+        "x": 503.315,
+        "y": 205.74,
+        "kind": "parking",
+        "label": "Parking C",
+        "status": "direction_on_board"
+      },
+      {
+        "id": "parking-east",
+        "x": 736.305,
+        "y": 205.74,
+        "kind": "parking",
+        "label": "Parking C",
+        "status": "direction_on_board"
+      }
+    ],
+    "2": [
+      {
+        "id": "station",
+        "x": 905,
+        "y": 205.74,
+        "kind": "station",
+        "label": "Kierunek dworca",
+        "status": "direction_on_board"
+      },
+      {
+        "id": "parking-centre",
+        "x": 503.315,
+        "y": 205.74,
+        "kind": "parking",
+        "label": "Parking E",
+        "status": "direction_on_board"
+      },
+      {
+        "id": "parking-east",
+        "x": 736.305,
+        "y": 205.74,
+        "kind": "parking",
+        "label": "Parking E",
+        "status": "direction_on_board"
+      }
+    ]
+  },
+  "groundDoors": [
+    [
+      466.958,
+      410.883
+    ],
+    [
+      583.974,
+      411.99
+    ],
+    [
+      753.384,
+      410.335
+    ]
+  ],
+  "busOrigin": [
+    930.42,
+    205.74
+  ],
+  "busDoor": [
+    918.698,
+    321.29
+  ],
+  "validation": [
+    {
+      "floor": 0,
+      "maxAnchorError": 0.0,
+      "minJacobian": 0.175896
+    },
+    {
+      "floor": 1,
+      "maxAnchorError": 0.0,
+      "minJacobian": 1.0
+    },
+    {
+      "floor": 2,
+      "maxAnchorError": 0.0,
+      "minJacobian": 0.072927
+    }
+  ]
+}
