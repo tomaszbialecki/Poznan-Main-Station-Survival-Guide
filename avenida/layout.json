@@ -1,6 +1,6 @@
 {
-  "version": 9,
-  "method": "shared_shell_affine_interiors",
+  "version": 10,
+  "method": "fixed_shell_shared_core_mesh",
   "sourceDate": "2026-12-17",
   "metricSurvey": false,
   "masterBounds": [
@@ -29,7 +29,9 @@
           501.955,
           346.625
         ]
-      }
+      },
+      "label": "Schody w centralnym atrium",
+      "evidence": "ground_photo_and_directory"
     },
     "escalator-east": {
       "type": "escalator",
@@ -50,7 +52,9 @@
           812.705,
           340.955
         ]
-      }
+      },
+      "label": "Schody we wschodnim atrium",
+      "evidence": "directory_correspondence"
     },
     "escalator-west": {
       "type": "escalator",
@@ -67,7 +71,9 @@
           269.075,
           306.825
         ]
-      }
+      },
+      "label": "Schody w zachodniej części",
+      "evidence": "directory_correspondence"
     },
     "lift-front-centre": {
       "type": "lift",
@@ -88,7 +94,9 @@
           470.405,
           404.315
         ]
-      }
+      },
+      "label": "Winda przy Play / Rainbow",
+      "evidence": "ground_photo_and_directory"
     },
     "lift-front-east": {
       "type": "lift",
@@ -109,7 +117,68 @@
           816.295,
           400.665
         ]
-      }
+      },
+      "label": "Winda przy wschodnim wejściu",
+      "evidence": "directory_correspondence"
+    },
+    "lift-west": {
+      "type": "lift",
+      "at": [
+        279,
+        280
+      ],
+      "floors": {
+        "1": [
+          279,
+          280
+        ],
+        "2": [
+          309.695,
+          288.915
+        ]
+      },
+      "label": "Winda w zachodniej części",
+      "evidence": "directory_correspondence"
+    },
+    "stairs-north-centre": {
+      "type": "stairs",
+      "at": [
+        472.645,
+        217.385
+      ],
+      "registerInterior": false,
+      "floors": {
+        "1": [
+          472.645,
+          217.385
+        ],
+        "2": [
+          502.205,
+          220.355
+        ]
+      },
+      "label": "Schody przy parkingu — środek",
+      "evidence": "directory_correspondence"
+    },
+    "stairs-north-east": {
+      "type": "stairs",
+      "at": [
+        767.5,
+        217.385
+      ],
+      "registerInterior": false,
+      "floors": {
+        "1": [
+          767.5,
+          217.385
+        ],
+        "2": [
+          785,
+          226.415
+        ]
+      },
+      "label": "Schody przy parkingu — wschód",
+      "evidence": "directory_correspondence"
     },
     "lift-north-centre": {
       "type": "lift",
@@ -126,7 +195,9 @@
           471.535,
           220.355
         ]
-      }
+      },
+      "label": "Winda przy parkingu — środek",
+      "evidence": "directory_correspondence"
     },
     "lift-north-east": {
       "type": "lift",
@@ -143,7 +214,9 @@
           758.185,
           226.355
         ]
-      }
+      },
+      "label": "Winda przy parkingu — wschód",
+      "evidence": "directory_correspondence"
     }
   },
   "facilities": {
@@ -151,50 +224,58 @@
       {
         "id": "escalator-centre",
         "type": "escalator",
-        "x": 530.108,
-        "y": 331.035,
+        "x": 490.215,
+        "y": 343.095,
         "levels": [
           0,
           1,
           2
         ],
-        "status": "schematic_correspondence"
+        "label": "Schody w centralnym atrium",
+        "evidence": "ground_photo_and_directory",
+        "status": "aligned_directory_correspondence"
       },
       {
         "id": "escalator-east",
         "type": "escalator",
-        "x": 868.587,
-        "y": 341.591,
+        "x": 810.555,
+        "y": 327.415,
         "levels": [
           0,
           1,
           2
         ],
-        "status": "schematic_correspondence"
+        "label": "Schody we wschodnim atrium",
+        "evidence": "directory_correspondence",
+        "status": "aligned_directory_correspondence"
       },
       {
         "id": "lift-front-centre",
         "type": "lift",
-        "x": 521.221,
-        "y": 386.023,
+        "x": 465.095,
+        "y": 391.155,
         "levels": [
           0,
           1,
           2
         ],
-        "status": "schematic_correspondence"
+        "label": "Winda przy Play / Rainbow",
+        "evidence": "ground_photo_and_directory",
+        "status": "aligned_directory_correspondence"
       },
       {
         "id": "lift-front-east",
         "type": "lift",
-        "x": 870.788,
-        "y": 389.664,
+        "x": 802.205,
+        "y": 391.155,
         "levels": [
           0,
           1,
           2
         ],
-        "status": "schematic_correspondence"
+        "label": "Winda przy wschodnim wejściu",
+        "evidence": "directory_correspondence",
+        "status": "aligned_directory_correspondence"
       },
       {
         "id": "parking-escalator",
@@ -219,8 +300,8 @@
       {
         "id": "wc-east",
         "type": "wc",
-        "x": 833.537,
-        "y": 251.362,
+        "x": 814.048,
+        "y": 246.601,
         "levels": [
           0
         ],
@@ -229,8 +310,8 @@
       {
         "id": "atm-0",
         "type": "atm",
-        "x": 541.812,
-        "y": 354.095,
+        "x": 514.115,
+        "y": 362.468,
         "levels": [
           0
         ],
@@ -239,8 +320,8 @@
       {
         "id": "atm-1",
         "type": "atm",
-        "x": 850.351,
-        "y": 383.096,
+        "x": 800.565,
+        "y": 380.651,
         "levels": [
           0
         ],
@@ -258,7 +339,9 @@
           1,
           2
         ],
-        "status": "schematic_correspondence"
+        "label": "Schody w centralnym atrium",
+        "evidence": "ground_photo_and_directory",
+        "status": "aligned_directory_correspondence"
       },
       {
         "id": "escalator-east",
@@ -270,7 +353,9 @@
           1,
           2
         ],
-        "status": "schematic_correspondence"
+        "label": "Schody we wschodnim atrium",
+        "evidence": "directory_correspondence",
+        "status": "aligned_directory_correspondence"
       },
       {
         "id": "escalator-west",
@@ -281,7 +366,9 @@
           1,
           2
         ],
-        "status": "schematic_correspondence"
+        "label": "Schody w zachodniej części",
+        "evidence": "directory_correspondence",
+        "status": "aligned_directory_correspondence"
       },
       {
         "id": "lift-front-centre",
@@ -293,7 +380,9 @@
           1,
           2
         ],
-        "status": "schematic_correspondence"
+        "label": "Winda przy Play / Rainbow",
+        "evidence": "ground_photo_and_directory",
+        "status": "aligned_directory_correspondence"
       },
       {
         "id": "lift-front-east",
@@ -305,7 +394,48 @@
           1,
           2
         ],
-        "status": "schematic_correspondence"
+        "label": "Winda przy wschodnim wejściu",
+        "evidence": "directory_correspondence",
+        "status": "aligned_directory_correspondence"
+      },
+      {
+        "id": "lift-west",
+        "type": "lift",
+        "x": 279.0,
+        "y": 280.0,
+        "levels": [
+          1,
+          2
+        ],
+        "label": "Winda w zachodniej części",
+        "evidence": "directory_correspondence",
+        "status": "aligned_directory_correspondence"
+      },
+      {
+        "id": "stairs-north-centre",
+        "type": "stairs",
+        "x": 472.645,
+        "y": 217.385,
+        "levels": [
+          1,
+          2
+        ],
+        "label": "Schody przy parkingu — środek",
+        "evidence": "directory_correspondence",
+        "status": "aligned_directory_correspondence"
+      },
+      {
+        "id": "stairs-north-east",
+        "type": "stairs",
+        "x": 767.5,
+        "y": 217.385,
+        "levels": [
+          1,
+          2
+        ],
+        "label": "Schody przy parkingu — wschód",
+        "evidence": "directory_correspondence",
+        "status": "aligned_directory_correspondence"
       },
       {
         "id": "lift-north-centre",
@@ -316,7 +446,9 @@
           1,
           2
         ],
-        "status": "schematic_correspondence"
+        "label": "Winda przy parkingu — środek",
+        "evidence": "directory_correspondence",
+        "status": "aligned_directory_correspondence"
       },
       {
         "id": "lift-north-east",
@@ -327,43 +459,15 @@
           1,
           2
         ],
-        "status": "schematic_correspondence"
-      },
-      {
-        "id": "lift-west",
-        "type": "lift",
-        "x": 279.0,
-        "y": 280.0,
-        "levels": [
-          1
-        ],
-        "status": "floor_plan_only"
+        "label": "Winda przy parkingu — wschód",
+        "evidence": "directory_correspondence",
+        "status": "aligned_directory_correspondence"
       },
       {
         "id": "wc-centre",
         "type": "wc",
         "x": 441.57,
         "y": 217.435,
-        "levels": [
-          1
-        ],
-        "status": "floor_plan_only"
-      },
-      {
-        "id": "stairs-north-centre",
-        "type": "stairs",
-        "x": 472.645,
-        "y": 217.385,
-        "levels": [
-          1
-        ],
-        "status": "floor_plan_only"
-      },
-      {
-        "id": "stairs-north-east",
-        "type": "stairs",
-        "x": 767.5,
-        "y": 217.385,
         "levels": [
           1
         ],
@@ -394,99 +498,142 @@
       {
         "id": "escalator-centre",
         "type": "escalator",
-        "x": 501.724,
-        "y": 339.49,
+        "x": 490.215,
+        "y": 343.095,
         "levels": [
           0,
           1,
           2
         ],
-        "status": "schematic_correspondence"
+        "label": "Schody w centralnym atrium",
+        "evidence": "ground_photo_and_directory",
+        "status": "aligned_directory_correspondence"
       },
       {
         "id": "escalator-east",
         "type": "escalator",
-        "x": 812.533,
-        "y": 333.984,
+        "x": 810.555,
+        "y": 327.415,
         "levels": [
           0,
           1,
           2
         ],
-        "status": "schematic_correspondence"
+        "label": "Schody we wschodnim atrium",
+        "evidence": "directory_correspondence",
+        "status": "aligned_directory_correspondence"
       },
       {
         "id": "escalator-west",
         "type": "escalator",
-        "x": 268.8,
-        "y": 300.842,
+        "x": 261.325,
+        "y": 297.295,
         "levels": [
           1,
           2
         ],
-        "status": "schematic_correspondence"
+        "label": "Schody w zachodniej części",
+        "evidence": "directory_correspondence",
+        "status": "aligned_directory_correspondence"
       },
       {
         "id": "lift-front-centre",
         "type": "lift",
-        "x": 470.168,
-        "y": 395.511,
+        "x": 465.095,
+        "y": 391.155,
         "levels": [
           0,
           1,
           2
         ],
-        "status": "schematic_correspondence"
+        "label": "Winda przy Play / Rainbow",
+        "evidence": "ground_photo_and_directory",
+        "status": "aligned_directory_correspondence"
       },
       {
         "id": "lift-front-east",
         "type": "lift",
-        "x": 816.123,
-        "y": 391.967,
+        "x": 802.205,
+        "y": 391.155,
         "levels": [
           0,
           1,
           2
         ],
-        "status": "schematic_correspondence"
-      },
-      {
-        "id": "lift-north-centre",
-        "type": "lift",
-        "x": 471.298,
-        "y": 216.873,
-        "levels": [
-          1,
-          2
-        ],
-        "status": "schematic_correspondence"
-      },
-      {
-        "id": "lift-north-east",
-        "type": "lift",
-        "x": 758.002,
-        "y": 222.7,
-        "levels": [
-          1,
-          2
-        ],
-        "status": "schematic_correspondence"
+        "label": "Winda przy wschodnim wejściu",
+        "evidence": "directory_correspondence",
+        "status": "aligned_directory_correspondence"
       },
       {
         "id": "lift-west",
         "type": "lift",
-        "x": 309.428,
-        "y": 283.45,
+        "x": 279.0,
+        "y": 280.0,
         "levels": [
+          1,
           2
         ],
-        "status": "floor_plan_only"
+        "label": "Winda w zachodniej części",
+        "evidence": "directory_correspondence",
+        "status": "aligned_directory_correspondence"
+      },
+      {
+        "id": "stairs-north-centre",
+        "type": "stairs",
+        "x": 472.645,
+        "y": 217.385,
+        "levels": [
+          1,
+          2
+        ],
+        "label": "Schody przy parkingu — środek",
+        "evidence": "directory_correspondence",
+        "status": "aligned_directory_correspondence"
+      },
+      {
+        "id": "stairs-north-east",
+        "type": "stairs",
+        "x": 767.5,
+        "y": 217.385,
+        "levels": [
+          1,
+          2
+        ],
+        "label": "Schody przy parkingu — wschód",
+        "evidence": "directory_correspondence",
+        "status": "aligned_directory_correspondence"
+      },
+      {
+        "id": "lift-north-centre",
+        "type": "lift",
+        "x": 503.315,
+        "y": 217.385,
+        "levels": [
+          1,
+          2
+        ],
+        "label": "Winda przy parkingu — środek",
+        "evidence": "directory_correspondence",
+        "status": "aligned_directory_correspondence"
+      },
+      {
+        "id": "lift-north-east",
+        "type": "lift",
+        "x": 736.305,
+        "y": 217.385,
+        "levels": [
+          1,
+          2
+        ],
+        "label": "Winda przy parkingu — wschód",
+        "evidence": "directory_correspondence",
+        "status": "aligned_directory_correspondence"
       },
       {
         "id": "wc-centre",
         "type": "wc",
-        "x": 439.797,
-        "y": 216.932,
+        "x": 442.533,
+        "y": 217.257,
         "levels": [
           2
         ],
@@ -495,28 +642,8 @@
       {
         "id": "wc-east",
         "type": "wc",
-        "x": 816.128,
-        "y": 222.758,
-        "levels": [
-          2
-        ],
-        "status": "floor_plan_only"
-      },
-      {
-        "id": "stairs-north-centre",
-        "type": "stairs",
-        "x": 501.974,
-        "y": 216.873,
-        "levels": [
-          2
-        ],
-        "status": "floor_plan_only"
-      },
-      {
-        "id": "stairs-north-east",
-        "type": "stairs",
-        "x": 784.822,
-        "y": 222.758,
+        "x": 815.866,
+        "y": 221.886,
         "levels": [
           2
         ],
@@ -525,8 +652,8 @@
       {
         "id": "atm-0",
         "type": "atm",
-        "x": 489.767,
-        "y": 224.297,
+        "x": 509.423,
+        "y": 224.933,
         "levels": [
           2
         ],
@@ -1132,18 +1259,148 @@
     ]
   },
   "shellPath": "M443.32,406.46h487.1V205.74H84.42c-3.23,.07-6.31,1.37-8.62,3.63-1.82,1.8-3.13,4.05-3.8,6.52-.87,3.72-1.43,7.51-1.67,11.32-.45,5.27-.66,11.47-.66,19.51,.01,9.65,.84,19.28,2.48,28.79,1.85,11.09,4.22,20.25,7.59,21.27l363.58,109.68h0Z",
+  "photoEvidence": {
+    "lift-front-centre": {
+      "photos": [
+        "IMG_20261217_152023377.jpg",
+        "IMG_20261217_152025293.jpg",
+        "IMG_20261217_152037261.jpg"
+      ],
+      "observation": "Parter: winda w bocznym holu przy Play, naprzeciw Rainbow i przy wejściu."
+    },
+    "escalator-centre": {
+      "photos": [
+        "IMG_20261217_152041879.jpg"
+      ],
+      "observation": "Parter: para schodów ruchomych w atrium między apteką i Paris Optique."
+    },
+    "bus-entrance": {
+      "photos": [
+        "IMG_20261217_152813418.jpg",
+        "IMG_20261217_152814928.jpg",
+        "IMG_20261217_152854461.jpg"
+      ],
+      "observation": "Przeszklony przedsionek oddziela galerię od stanowisk; kasa i poczekalnia są osobną strefą parteru."
+    },
+    "unlocated-escalator": {
+      "photos": [
+        "IMG_20261217_133924738.jpg"
+      ],
+      "observation": "Zdjęcie potwierdza parę schodów prowadzącą na 0, ale nie identyfikuje jej jednoznacznie na rzucie."
+    }
+  },
+  "connections": [
+    {
+      "core": "escalator-centre",
+      "from": 0,
+      "to": 1,
+      "type": "escalator",
+      "status": "ground_photo_and_directory"
+    },
+    {
+      "core": "escalator-centre",
+      "from": 1,
+      "to": 2,
+      "type": "escalator",
+      "status": "ground_photo_and_directory"
+    },
+    {
+      "core": "escalator-east",
+      "from": 0,
+      "to": 1,
+      "type": "escalator",
+      "status": "directory_correspondence"
+    },
+    {
+      "core": "escalator-east",
+      "from": 1,
+      "to": 2,
+      "type": "escalator",
+      "status": "directory_correspondence"
+    },
+    {
+      "core": "escalator-west",
+      "from": 1,
+      "to": 2,
+      "type": "escalator",
+      "status": "directory_correspondence"
+    },
+    {
+      "core": "lift-front-centre",
+      "from": 0,
+      "to": 1,
+      "type": "lift",
+      "status": "ground_photo_and_directory"
+    },
+    {
+      "core": "lift-front-centre",
+      "from": 1,
+      "to": 2,
+      "type": "lift",
+      "status": "ground_photo_and_directory"
+    },
+    {
+      "core": "lift-front-east",
+      "from": 0,
+      "to": 1,
+      "type": "lift",
+      "status": "directory_correspondence"
+    },
+    {
+      "core": "lift-front-east",
+      "from": 1,
+      "to": 2,
+      "type": "lift",
+      "status": "directory_correspondence"
+    },
+    {
+      "core": "lift-west",
+      "from": 1,
+      "to": 2,
+      "type": "lift",
+      "status": "directory_correspondence"
+    },
+    {
+      "core": "stairs-north-centre",
+      "from": 1,
+      "to": 2,
+      "type": "stairs",
+      "status": "directory_correspondence"
+    },
+    {
+      "core": "stairs-north-east",
+      "from": 1,
+      "to": 2,
+      "type": "stairs",
+      "status": "directory_correspondence"
+    },
+    {
+      "core": "lift-north-centre",
+      "from": 1,
+      "to": 2,
+      "type": "lift",
+      "status": "directory_correspondence"
+    },
+    {
+      "core": "lift-north-east",
+      "from": 1,
+      "to": 2,
+      "type": "lift",
+      "status": "directory_correspondence"
+    }
+  ],
   "groundDoors": [
     [
-      527.741,
-      407.185
+      465.095,
+      406.46
     ],
     [
-      678.895,
-      407.185
+      678.8953498538809,
+      406.46
     ],
     [
-      839.441,
-      407.185
+      802.205,
+      406.46
     ]
   ],
   "busOrigin": [
@@ -1151,24 +1408,27 @@
     205.74
   ],
   "busDoor": [
-    924.802,
+    930.42,
     323.539
   ],
   "validation": [
     {
       "floor": 0,
       "identicalShell": true,
-      "affineDeterminant": 0.971519
+      "minimumTriangleDeterminant": 0.807262,
+      "maxCoreError": 0.0
     },
     {
       "floor": 1,
       "identicalShell": true,
-      "affineDeterminant": 1.0
+      "minimumTriangleDeterminant": 1,
+      "maxCoreError": 0.0
     },
     {
       "floor": 2,
       "identicalShell": true,
-      "affineDeterminant": 0.971253
+      "minimumTriangleDeterminant": 0.765428,
+      "maxCoreError": 0.0
     }
   ]
 }
