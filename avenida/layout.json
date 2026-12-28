@@ -1,5 +1,5 @@
 {
-  "version": 12,
+  "version": 14,
   "method": "source_affine_no_icon_deformation",
   "sourceDate": "2026-12-17",
   "metricSurvey": false,
@@ -28,7 +28,8 @@
       },
       "code": "S1",
       "label": "Schody w centralnym atrium",
-      "evidence": "ground_photo_and_directory"
+      "evidence": "ground_photo_and_directory",
+      "connectionStatus": "unverified"
     },
     "escalator-east": {
       "type": "escalator",
@@ -48,7 +49,8 @@
       },
       "code": "S2",
       "label": "Schody we wschodnim atrium",
-      "evidence": "directory_correspondence"
+      "evidence": "directory_correspondence",
+      "connectionStatus": "unverified"
     },
     "escalator-west": {
       "type": "escalator",
@@ -64,7 +66,8 @@
       },
       "code": "S3",
       "label": "Schody w zachodniej części",
-      "evidence": "directory_correspondence"
+      "evidence": "directory_correspondence",
+      "connectionStatus": "unverified"
     },
     "lift-front-centre": {
       "type": "lift",
@@ -84,7 +87,8 @@
       },
       "code": "W1",
       "label": "Winda przy Play / Rainbow",
-      "evidence": "ground_photo_and_directory"
+      "evidence": "ground_photo_and_directory",
+      "connectionStatus": "unverified"
     },
     "lift-front-east": {
       "type": "lift",
@@ -104,7 +108,8 @@
       },
       "code": "W2",
       "label": "Winda przy wschodnim wejściu",
-      "evidence": "directory_correspondence"
+      "evidence": "directory_correspondence",
+      "connectionStatus": "unverified"
     },
     "lift-west": {
       "type": "lift",
@@ -120,7 +125,8 @@
       },
       "code": "W3",
       "label": "Winda w zachodniej części",
-      "evidence": "directory_correspondence"
+      "evidence": "directory_correspondence",
+      "connectionStatus": "unverified"
     },
     "stairs-north-centre": {
       "type": "stairs",
@@ -136,7 +142,8 @@
       },
       "code": "P1",
       "label": "Schody przy parkingu — środek",
-      "evidence": "directory_correspondence"
+      "evidence": "directory_correspondence",
+      "connectionStatus": "unverified"
     },
     "stairs-north-east": {
       "type": "stairs",
@@ -152,7 +159,8 @@
       },
       "code": "P2",
       "label": "Schody przy parkingu — wschód",
-      "evidence": "directory_correspondence"
+      "evidence": "directory_correspondence",
+      "connectionStatus": "unverified"
     },
     "lift-north-centre": {
       "type": "lift",
@@ -168,7 +176,8 @@
       },
       "code": "W4",
       "label": "Winda przy parkingu — środek",
-      "evidence": "directory_correspondence"
+      "evidence": "directory_correspondence",
+      "connectionStatus": "unverified"
     },
     "lift-north-east": {
       "type": "lift",
@@ -184,7 +193,8 @@
       },
       "code": "W5",
       "label": "Winda przy parkingu — wschód",
-      "evidence": "directory_correspondence"
+      "evidence": "directory_correspondence",
+      "connectionStatus": "unverified"
     }
   },
   "facilities": {
@@ -202,7 +212,8 @@
         "label": "Schody w centralnym atrium",
         "code": "S1",
         "evidence": "ground_photo_and_directory",
-        "status": "source_position_provisional_connection"
+        "status": "source_position_provisional_connection",
+        "connectionStatus": "unverified"
       },
       {
         "id": "escalator-east",
@@ -217,7 +228,8 @@
         "label": "Schody we wschodnim atrium",
         "code": "S2",
         "evidence": "directory_correspondence",
-        "status": "source_position_provisional_connection"
+        "status": "source_position_provisional_connection",
+        "connectionStatus": "unverified"
       },
       {
         "id": "lift-front-centre",
@@ -232,7 +244,8 @@
         "label": "Winda przy Play / Rainbow",
         "code": "W1",
         "evidence": "ground_photo_and_directory",
-        "status": "source_position_provisional_connection"
+        "status": "source_position_provisional_connection",
+        "connectionStatus": "unverified"
       },
       {
         "id": "lift-front-east",
@@ -247,7 +260,8 @@
         "label": "Winda przy wschodnim wejściu",
         "code": "W2",
         "evidence": "directory_correspondence",
-        "status": "source_position_provisional_connection"
+        "status": "source_position_provisional_connection",
+        "connectionStatus": "unverified"
       },
       {
         "id": "parking-escalator",
@@ -314,7 +328,8 @@
         "label": "Schody w centralnym atrium",
         "code": "S1",
         "evidence": "ground_photo_and_directory",
-        "status": "source_position_provisional_connection"
+        "status": "source_position_provisional_connection",
+        "connectionStatus": "unverified"
       },
       {
         "id": "escalator-east",
@@ -329,7 +344,8 @@
         "label": "Schody we wschodnim atrium",
         "code": "S2",
         "evidence": "directory_correspondence",
-        "status": "source_position_provisional_connection"
+        "status": "source_position_provisional_connection",
+        "connectionStatus": "unverified"
       },
       {
         "id": "escalator-west",
@@ -343,7 +359,8 @@
         "label": "Schody w zachodniej części",
         "code": "S3",
         "evidence": "directory_correspondence",
-        "status": "source_position_provisional_connection"
+        "status": "source_position_provisional_connection",
+        "connectionStatus": "unverified"
       },
       {
         "id": "lift-front-centre",
@@ -358,7 +375,8 @@
         "label": "Winda przy Play / Rainbow",
         "code": "W1",
         "evidence": "ground_photo_and_directory",
-        "status": "source_position_provisional_connection"
+        "status": "source_position_provisional_connection",
+        "connectionStatus": "unverified"
       },
       {
         "id": "lift-front-east",
@@ -373,7 +391,8 @@
         "label": "Winda przy wschodnim wejściu",
         "code": "W2",
         "evidence": "directory_correspondence",
-        "status": "source_position_provisional_connection"
+        "status": "source_position_provisional_connection",
+        "connectionStatus": "unverified"
       },
       {
         "id": "lift-west",
@@ -387,7 +406,8 @@
         "label": "Winda w zachodniej części",
         "code": "W3",
         "evidence": "directory_correspondence",
-        "status": "source_position_provisional_connection"
+        "status": "source_position_provisional_connection",
+        "connectionStatus": "unverified"
       },
       {
         "id": "stairs-north-centre",
@@ -401,7 +421,8 @@
         "label": "Schody przy parkingu — środek",
         "code": "P1",
         "evidence": "directory_correspondence",
-        "status": "source_position_provisional_connection"
+        "status": "source_position_provisional_connection",
+        "connectionStatus": "unverified"
       },
       {
         "id": "stairs-north-east",
@@ -415,7 +436,8 @@
         "label": "Schody przy parkingu — wschód",
         "code": "P2",
         "evidence": "directory_correspondence",
-        "status": "source_position_provisional_connection"
+        "status": "source_position_provisional_connection",
+        "connectionStatus": "unverified"
       },
       {
         "id": "lift-north-centre",
@@ -429,7 +451,9 @@
         "label": "Winda przy parkingu — środek",
         "code": "W4",
         "evidence": "directory_correspondence",
-        "status": "source_position_provisional_connection"
+        "status": "withheld_geometry_conflict",
+        "connectionStatus": "unverified",
+        "geometryStatus": "unit_overlap"
       },
       {
         "id": "lift-north-east",
@@ -443,7 +467,8 @@
         "label": "Winda przy parkingu — wschód",
         "code": "W5",
         "evidence": "directory_correspondence",
-        "status": "source_position_provisional_connection"
+        "status": "source_position_provisional_connection",
+        "connectionStatus": "unverified"
       },
       {
         "id": "wc-centre",
@@ -490,7 +515,8 @@
         "label": "Schody w centralnym atrium",
         "code": "S1",
         "evidence": "ground_photo_and_directory",
-        "status": "source_position_provisional_connection"
+        "status": "source_position_provisional_connection",
+        "connectionStatus": "unverified"
       },
       {
         "id": "escalator-east",
@@ -505,7 +531,8 @@
         "label": "Schody we wschodnim atrium",
         "code": "S2",
         "evidence": "directory_correspondence",
-        "status": "source_position_provisional_connection"
+        "status": "source_position_provisional_connection",
+        "connectionStatus": "unverified"
       },
       {
         "id": "escalator-west",
@@ -519,7 +546,8 @@
         "label": "Schody w zachodniej części",
         "code": "S3",
         "evidence": "directory_correspondence",
-        "status": "source_position_provisional_connection"
+        "status": "source_position_provisional_connection",
+        "connectionStatus": "unverified"
       },
       {
         "id": "lift-front-centre",
@@ -534,7 +562,8 @@
         "label": "Winda przy Play / Rainbow",
         "code": "W1",
         "evidence": "ground_photo_and_directory",
-        "status": "source_position_provisional_connection"
+        "status": "source_position_provisional_connection",
+        "connectionStatus": "unverified"
       },
       {
         "id": "lift-front-east",
@@ -549,7 +578,8 @@
         "label": "Winda przy wschodnim wejściu",
         "code": "W2",
         "evidence": "directory_correspondence",
-        "status": "source_position_provisional_connection"
+        "status": "source_position_provisional_connection",
+        "connectionStatus": "unverified"
       },
       {
         "id": "lift-west",
@@ -563,7 +593,8 @@
         "label": "Winda w zachodniej części",
         "code": "W3",
         "evidence": "directory_correspondence",
-        "status": "source_position_provisional_connection"
+        "status": "source_position_provisional_connection",
+        "connectionStatus": "unverified"
       },
       {
         "id": "stairs-north-centre",
@@ -577,7 +608,9 @@
         "label": "Schody przy parkingu — środek",
         "code": "P1",
         "evidence": "directory_correspondence",
-        "status": "source_position_provisional_connection"
+        "status": "withheld_geometry_conflict",
+        "connectionStatus": "unverified",
+        "geometryStatus": "unit_overlap"
       },
       {
         "id": "stairs-north-east",
@@ -591,7 +624,8 @@
         "label": "Schody przy parkingu — wschód",
         "code": "P2",
         "evidence": "directory_correspondence",
-        "status": "source_position_provisional_connection"
+        "status": "source_position_provisional_connection",
+        "connectionStatus": "unverified"
       },
       {
         "id": "lift-north-centre",
@@ -605,7 +639,8 @@
         "label": "Winda przy parkingu — środek",
         "code": "W4",
         "evidence": "directory_correspondence",
-        "status": "source_position_provisional_connection"
+        "status": "source_position_provisional_connection",
+        "connectionStatus": "unverified"
       },
       {
         "id": "lift-north-east",
@@ -619,7 +654,8 @@
         "label": "Winda przy parkingu — wschód",
         "code": "W5",
         "evidence": "directory_correspondence",
-        "status": "source_position_provisional_connection"
+        "status": "source_position_provisional_connection",
+        "connectionStatus": "unverified"
       },
       {
         "id": "wc-centre",
@@ -1287,98 +1323,98 @@
       "from": 0,
       "to": 1,
       "type": "escalator",
-      "status": "ground_photo_and_directory"
+      "status": "unverified"
     },
     {
       "core": "escalator-centre",
       "from": 1,
       "to": 2,
       "type": "escalator",
-      "status": "ground_photo_and_directory"
+      "status": "unverified"
     },
     {
       "core": "escalator-east",
       "from": 0,
       "to": 1,
       "type": "escalator",
-      "status": "directory_correspondence"
+      "status": "unverified"
     },
     {
       "core": "escalator-east",
       "from": 1,
       "to": 2,
       "type": "escalator",
-      "status": "directory_correspondence"
+      "status": "unverified"
     },
     {
       "core": "escalator-west",
       "from": 1,
       "to": 2,
       "type": "escalator",
-      "status": "directory_correspondence"
+      "status": "unverified"
     },
     {
       "core": "lift-front-centre",
       "from": 0,
       "to": 1,
       "type": "lift",
-      "status": "ground_photo_and_directory"
+      "status": "unverified"
     },
     {
       "core": "lift-front-centre",
       "from": 1,
       "to": 2,
       "type": "lift",
-      "status": "ground_photo_and_directory"
+      "status": "unverified"
     },
     {
       "core": "lift-front-east",
       "from": 0,
       "to": 1,
       "type": "lift",
-      "status": "directory_correspondence"
+      "status": "unverified"
     },
     {
       "core": "lift-front-east",
       "from": 1,
       "to": 2,
       "type": "lift",
-      "status": "directory_correspondence"
+      "status": "unverified"
     },
     {
       "core": "lift-west",
       "from": 1,
       "to": 2,
       "type": "lift",
-      "status": "directory_correspondence"
+      "status": "unverified"
     },
     {
       "core": "stairs-north-centre",
       "from": 1,
       "to": 2,
       "type": "stairs",
-      "status": "directory_correspondence"
+      "status": "unverified"
     },
     {
       "core": "stairs-north-east",
       "from": 1,
       "to": 2,
       "type": "stairs",
-      "status": "directory_correspondence"
+      "status": "unverified"
     },
     {
       "core": "lift-north-centre",
       "from": 1,
       "to": 2,
       "type": "lift",
-      "status": "directory_correspondence"
+      "status": "unverified"
     },
     {
       "core": "lift-north-east",
       "from": 1,
       "to": 2,
       "type": "lift",
-      "status": "directory_correspondence"
+      "status": "unverified"
     }
   ],
   "groundDoors": [
