@@ -2,11 +2,11 @@
 
 Interaktywna mapa Poznania Głównego inspirowana mapami z gier. Projektujemy dla osoby, która pierwszy raz jest na dworcu, ma kilka minut do odjazdu i nie zna jego układu ani języka polskiego.
 
-Aktualizacja mapy 10: 28.12.2026, na podstawie zdjęć tablicy Avenidy z 17.12.2026. Kod źródłowy jest na `main`; pliki publikowane przez GitHub Pages na `gh-pages`. Starszy podgląd Sites jest osobnym wdrożeniem.
+Aktualizacja mapy 11: 28.12.2026, na podstawie zdjęć tablicy Avenidy z 17.12.2026. Kod źródłowy jest na `main`; pliki publikowane przez GitHub Pages na `gh-pages`. Starszy podgląd Sites jest osobnym wdrożeniem.
 
 ## Dopasowanie poziomów
 
-Wersja 10 wyrównuje wspólne schody, windy i dojścia na 0/+1/+2. Otaczające wnętrza dopasowano do wspólnych punktów komunikacji, zachowując identyczny obrys budynku z wersji 09. Zdjęcia parteru identyfikują centralne schody, windę przy Play/Rainbow i przedsionek terminala autobusowego. Powiązania na wyższych piętrach oparto na tablicy. Szczegóły: `docs/avenida-layout-v10.md`.
+Wersja 11 usuwa deformowanie wnętrz do pozycji ikon z wersji 10. Przywraca proporcje lokali i przejść z rzutów źródłowych, zachowuje wspólny obrys oraz usuwa parking zasłaniający lokale na wyższych piętrach. Powiązania komunikacji między piętrami pozostają orientacyjne. Szczegóły: `docs/avenida-layout-v11.md`.
 
 ## Aktualizacja według zdjęć
 

@@ -1,3 +1,5 @@
+> Dokument historyczny: deformację i wymuszone pozycje zastępuje wersja 11.
+
 # Avenida — komunikacja między piętrami, wersja 10
 
 Dziesięć wspólnych punktów komunikacji (schody ruchome, windy, schody przy parkingach) ma stałe identyfikatory i identyczne współrzędne na obsługiwanych poziomach. Powiązania obejmują 14 par sąsiednich poziomów. Parter nie otrzymuje zachodnich i parkingowych pionów, które występują tylko na +1/+2.

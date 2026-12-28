@@ -62,3 +62,8 @@ Jednakowy obrys Avenidy na 0/+1/+2, dopasowanie wnętrz afiniczne zamiast deform
 ## Komunikacja pionowa 10 — 28.12.2026
 
 Wspólne kotwice schodów i wind, stały obrys oraz dopasowane otoczenie przejść. Dodatkowe fotografie parteru identyfikują centralne atrium, hol windy Play/Rainbow i przedsionek autobusowy. Szczegóły: `docs/avenida-layout-v10.md`.
+
+
+## Korekta proporcji 11 — 28.12.2026
+
+Porównanie z IMG_20261217_152052360.jpg: usunięto deformację do ikon, zachowano geometrię wnętrz i wspólny obrys. Powiązania między piętrami są orientacyjne. Szczegóły: `docs/avenida-layout-v11.md`.
