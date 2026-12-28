@@ -49,3 +49,6 @@ Ograniczenia: graf nawigacyjny nadal demonstracyjny. Dojście z hali i połącze
 
 ## Zdjęcia tablicy Avenidy — 17.12.2026
 Aktualizacja 07 (28.12.2026): 180 pozycji z numerami tablicy; metadane w `dist/avenida/board-2026-12-17.json`, ograniczenia i zmiany w `docs/avenida-photo-update-2026-12-17.md`. Godziny nie wynikają ze zdjęć. Współrzędne dodatkowych kiosków i piktogramów są przybliżone.
+
+## Rejestracja kondygnacji — wersja 08
+Wspólny układ, zachowane oryginały w `sources/avenida/`, odtwarzalna geometria w `scripts/register_avenida.py`, jawne robocze odpowiedniki pionów w `CORES`. Współrzędne wyrównano schematycznie, bez dowodu ich fizycznej tożsamości. Opis sprawdzenia i ograniczeń: `docs/avenida-layout-v08.md`.
