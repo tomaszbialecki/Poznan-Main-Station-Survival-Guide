@@ -1,4 +1,4 @@
-"""Register the photographed schematic floors to a common diagram, not a survey.
+"""Build an immutable common shell with affine-normalized source interiors.
 Requires numpy and svg.path. Originals are preserved in sources/avenida.
 """
 from pathlib import Path
@@ -23,26 +23,12 @@ CORES={
 def normalize(points,i):
  p=np.array(points,dtype=float);l,r,t,b=BOUNDS[i];ml,mr,mt,mb=MASTER
  return (p-[l,t])*[(mr-ml)/(r-l),(mb-mt)/(b-t)]+[ml,mt]
-def kernel(r2):return r2*np.log(r2+1e-30)
-class Warp:
- def __init__(self,i):
-  self.i=i
-  if i==1:return
-  ml,mr,mt,mb=MASTER
-  # Protect the exterior and its proportions; correct the interior around shared cores.
-  boundary=[[ml,mt],[mr,mt],[mr,mb],[443.32,mb],[75,297],[69.68,247],[ml+(mr-ml)*.25,mt],[ml+(mr-ml)*.5,mt],[ml+(mr-ml)*.75,mt],[mr,306]]
-  self.p=np.array(boundary+[normalize([c['floors'][str(i)]],i)[0].tolist() for c in CORES.values() if str(i) in c['floors']])/1000
-  target=np.array(boundary+[c['at'] for c in CORES.values() if str(i) in c['floors']])/1000
-  n=len(self.p);diff=self.p[:,None,:]-self.p[None,:,:];k=kernel(np.sum(diff**2,axis=2));p=np.c_[np.ones(n),self.p]
-  self.weights=np.linalg.solve(np.block([[k+np.eye(n)*1e-12,p],[p.T,np.zeros((3,3))]]),np.r_[target-self.p,np.zeros((3,2))])
- def __call__(self,points):
-  points=normalize(points,self.i)
-  if self.i==1:return points
-  p=points/1000;delta=p[:,None,:]-self.p[None,:,:]
-  design=np.c_[kernel(np.sum(delta**2,axis=2)),np.ones(len(p)),p]
-  return points+1000*design@self.weights
+class Frame:
+ """Affine normalization only: straight walls must remain straight."""
+ def __init__(self,i):self.i=i
+ def __call__(self,points):return normalize(points,self.i)
 
-warps=[Warp(i) for i in range(3)]
+warps=[Frame(i) for i in range(3)]
 
 def apply_transform(points,value):
  p=np.array(points,dtype=float);m=np.eye(3)
@@ -87,14 +73,24 @@ def geometry(el):
   return [([[x+rx*math.cos(t),y+ry*math.sin(t)] for t in np.linspace(0,2*math.pi,max(20,int(max(rx,ry)*4)))],True)]
  return []
 
-layout={'version':8,'method':'schematic_landmark_registration','sourceDate':'2026-12-17','metricSurvey':False,'masterBounds':list(MASTER),'cores':CORES,'facilities':{},'units':{},'portals':{}}
+layout={'version':9,'method':'shared_shell_affine_interiors','sourceDate':'2026-12-17','metricSurvey':False,'masterBounds':list(MASTER),'cores':CORES,'facilities':{},'units':{},'portals':{}}
 board=json.loads((ROOT/'dist/avenida/board-2026-12-17.json').read_text())
+# One immutable envelope, copied verbatim to every floor. No spline deformation.
+master_tree=ET.parse(ROOT/'sources/avenida/level-1.svg')
+master_floor=next(e for e in master_tree.getroot() if e.get('id')=='floor')
+SHELL=list(master_floor)[0].get('d')
+layout['shellPath']=SHELL
 for i in range(3):
- tree=ET.parse(ROOT/f'sources/avenida/level-{i}.svg');root=tree.getroot();warp=warps[i]
- for group in list(root):
-  if group.get('id') in ['service-targets','service-icons']:root.remove(group)
- # Warp every visible vector shape, including its interactive footprint and decorative borders.
- for el in root.iter():
+ source=ET.parse(ROOT/f'sources/avenida/level-{i}.svg').getroot();warp=warps[i]
+ root=ET.Element('{'+NS+'}svg',{'viewBox':'0 0 1000 600','class':'avenida-floor'})
+ defs=ET.SubElement(root,'{'+NS+'}defs');clip_id=f'avenida-shell-{i}'
+ clip=ET.SubElement(defs,'{'+NS+'}clipPath',{'id':clip_id,'clipPathUnits':'userSpaceOnUse'})
+ ET.SubElement(clip,'{'+NS+'}path',{'d':SHELL})
+ ET.SubElement(root,'{'+NS+'}path',{'d':SHELL,'data-building-shell':'avenida','fill':'#c7c8ca'})
+ interior=ET.SubElement(root,'{'+NS+'}g',{'clip-path':f'url(#{clip_id})','data-floor-interior':str(i)})
+ shops=next(e for e in source if e.get('id')=='shops');interior.append(shops)
+ # Restore unwarped source interiors; normalize with a single affine frame.
+ for el in shops.iter():
   paths=geometry(el)
   if not paths:continue
   path=[]
@@ -103,12 +99,13 @@ for i in range(3):
    path.append('M'+' L'.join(f'{x:.3f},{y:.3f}' for x,y in points)+(' Z' if closed else ''))
   keep={k:v for k,v in el.attrib.items() if k not in ['d','points','x','y','width','height','rx','ry','cx','cy','r','transform']}
   el.attrib.clear();el.attrib.update(keep);el.tag='{'+NS+'}path';el.set('d',' '.join(path))
- # The shared stair/lift landings are drawn by the app, not baked into each floor.
+ ET.SubElement(root,'{'+NS+'}path',{'d':SHELL,'data-shell-outline':'avenida','fill':'none','stroke':'#8194a5','stroke-width':'1.1','stroke-linejoin':'round','pointer-events':'none'})
  ET.SubElement(root,'{'+NS+'}g',{'id':'service-targets'});ET.SubElement(root,'{'+NS+'}g',{'id':'service-icons'})
- tree.write(ROOT/f'dist/avenida/level-{i}.svg',encoding='unicode')
+ ET.ElementTree(root).write(ROOT/f'dist/avenida/level-{i}.svg',encoding='unicode')
  facility=[]
  for id,c in CORES.items():
-  if str(i) in c['floors']:facility.append({'id':id,'type':c['type'],'x':c['at'][0],'y':c['at'][1],'levels':sorted(map(int,c['floors'])),'status':'schematic_correspondence'})
+  if str(i) in c['floors']:
+   point=warp([c['floors'][str(i)]])[0];facility.append({'id':id,'type':c['type'],'x':round(point[0],3),'y':round(point[1],3),'levels':sorted(map(int,c['floors'])),'status':'schematic_correspondence'})
  if i==0:extras=[('parking-escalator','escalator',371.375,303.265),('parking-stairs','stairs',339.8,293),('wc-east','wc',832.27,248.725)]
  elif i==1:extras=[('lift-west','lift',279,280),('wc-centre','wc',441.57,217.435),('stairs-north-centre','stairs',472.645,217.385),('stairs-north-east','stairs',767.5,217.385)]
  else:extras=[('lift-west','lift',309.695,288.915),('wc-centre','wc',440.04,220.415),('wc-east','wc',816.3,226.415),('stairs-north-centre','stairs',502.205,220.355),('stairs-north-east','stairs',785,226.415)]
@@ -126,15 +123,14 @@ for i in range(3):
 # Preserve source-based exterior door references in the registered frame.
 layout['groundDoors']=warps[0]([[528,409.92],[678.4,409.92],[838.145,409.92]]).round(3).tolist()
 layout['busOrigin']=warps[0]([[928.67,201.53]])[0].round(3).tolist();layout['busDoor']=warps[0]([[923.08,323.39]])[0].round(3).tolist()
-# Validate the map registration itself, not the physical accessibility of routes.
+# Verify an identical envelope and positive affine orientation, not hypothesized shafts.
 checks=[]
-for i,warp in enumerate(warps):
- maxerr=max((np.linalg.norm(warp([c['floors'][str(i)]])[0]-c['at']) for c in CORES.values() if str(i) in c['floors']),default=0)
- # Positive Jacobian: no folded or inverted parts throughout the sampled drawing frame.
- grid=np.array([[x,y] for x in np.linspace(90,925,100) for y in np.linspace(211,404,45)])
- p=warp(grid);dx=warp(grid+[.01,0])-p;dy=warp(grid+[0,.01])-p;det=(dx[:,0]*dy[:,1]-dx[:,1]*dy[:,0])/.0001
- checks.append({'floor':i,'maxAnchorError':round(float(maxerr),6),'minJacobian':round(float(det.min()),6)})
- if maxerr>.02 or det.min()<=0:raise ValueError(f'Invalid registration: {checks[-1]}')
+for i in range(3):
+ root=ET.parse(ROOT/f'dist/avenida/level-{i}.svg').getroot()
+ shell=next(e for e in root if e.get('data-building-shell'))
+ assert shell.get('d')==SHELL
+ l,r,t,b=BOUNDS[i];ml,mr,mt,mb=MASTER
+ checks.append({'floor':i,'identicalShell':True,'affineDeterminant':round((mr-ml)/(r-l)*(mb-mt)/(b-t),6)})
 layout['validation']=checks
 (ROOT/'dist/avenida/layout.json').write_text(json.dumps(layout,ensure_ascii=False,indent=2)+'\n')
 print(json.dumps(checks))

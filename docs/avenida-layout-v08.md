@@ -1,3 +1,5 @@
+> Dokument historyczny. Geometrię wersji 08 zastępuje `avenida-layout-v09.md`.
+
 # Avenida — wspólny schemat kondygnacji, wersja 08
 
 28.12.2026. Podstawa: zdjęcia tablicy z 17.12.2026 i dotychczasowe wektorowe rzuty centrum. To rejestracja schematów do wspólnego układu, nie inwentaryzacja architektoniczna ani pomiar geodezyjny.

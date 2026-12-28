@@ -52,3 +52,8 @@ Aktualizacja 07 (28.12.2026): 180 pozycji z numerami tablicy; metadane w `dist/a
 
 ## Rejestracja kondygnacji — wersja 08
 Wspólny układ, zachowane oryginały w `sources/avenida/`, odtwarzalna geometria w `scripts/register_avenida.py`, jawne robocze odpowiedniki pionów w `CORES`. Współrzędne wyrównano schematycznie, bez dowodu ich fizycznej tożsamości. Opis sprawdzenia i ograniczeń: `docs/avenida-layout-v08.md`.
+
+
+## Korekta bryły 09 — 28.12.2026
+
+Jednakowy obrys Avenidy na 0/+1/+2, dopasowanie wnętrz afiniczne zamiast deformacji TPS. Szczegóły: `docs/avenida-layout-v09.md`.

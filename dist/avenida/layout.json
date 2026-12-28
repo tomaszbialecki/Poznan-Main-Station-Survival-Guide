@@ -1,6 +1,6 @@
 {
-  "version": 8,
-  "method": "schematic_landmark_registration",
+  "version": 9,
+  "method": "shared_shell_affine_interiors",
   "sourceDate": "2026-12-17",
   "metricSurvey": false,
   "masterBounds": [
@@ -151,8 +151,8 @@
       {
         "id": "escalator-centre",
         "type": "escalator",
-        "x": 490.215,
-        "y": 343.095,
+        "x": 530.108,
+        "y": 331.035,
         "levels": [
           0,
           1,
@@ -163,8 +163,8 @@
       {
         "id": "escalator-east",
         "type": "escalator",
-        "x": 810.555,
-        "y": 327.415,
+        "x": 868.587,
+        "y": 341.591,
         "levels": [
           0,
           1,
@@ -175,8 +175,8 @@
       {
         "id": "lift-front-centre",
         "type": "lift",
-        "x": 465.095,
-        "y": 391.155,
+        "x": 521.221,
+        "y": 386.023,
         "levels": [
           0,
           1,
@@ -187,8 +187,8 @@
       {
         "id": "lift-front-east",
         "type": "lift",
-        "x": 802.205,
-        "y": 391.155,
+        "x": 870.788,
+        "y": 389.664,
         "levels": [
           0,
           1,
@@ -199,8 +199,8 @@
       {
         "id": "parking-escalator",
         "type": "escalator",
-        "x": 380.077,
-        "y": 305.231,
+        "x": 370.331,
+        "y": 304.084,
         "levels": [
           0
         ],
@@ -209,8 +209,8 @@
       {
         "id": "parking-stairs",
         "type": "stairs",
-        "x": 348.405,
-        "y": 294.716,
+        "x": 338.598,
+        "y": 294.162,
         "levels": [
           0
         ],
@@ -219,8 +219,8 @@
       {
         "id": "wc-east",
         "type": "wc",
-        "x": 801.3,
-        "y": 241.238,
+        "x": 833.537,
+        "y": 251.362,
         "levels": [
           0
         ],
@@ -229,8 +229,8 @@
       {
         "id": "atm-0",
         "type": "atm",
-        "x": 487.88,
-        "y": 364.301,
+        "x": 541.812,
+        "y": 354.095,
         "levels": [
           0
         ],
@@ -239,8 +239,8 @@
       {
         "id": "atm-1",
         "type": "atm",
-        "x": 769.459,
-        "y": 381.573,
+        "x": 850.351,
+        "y": 383.096,
         "levels": [
           0
         ],
@@ -394,8 +394,8 @@
       {
         "id": "escalator-centre",
         "type": "escalator",
-        "x": 490.215,
-        "y": 343.095,
+        "x": 501.724,
+        "y": 339.49,
         "levels": [
           0,
           1,
@@ -406,8 +406,8 @@
       {
         "id": "escalator-east",
         "type": "escalator",
-        "x": 810.555,
-        "y": 327.415,
+        "x": 812.533,
+        "y": 333.984,
         "levels": [
           0,
           1,
@@ -418,8 +418,8 @@
       {
         "id": "escalator-west",
         "type": "escalator",
-        "x": 261.325,
-        "y": 297.295,
+        "x": 268.8,
+        "y": 300.842,
         "levels": [
           1,
           2
@@ -429,8 +429,8 @@
       {
         "id": "lift-front-centre",
         "type": "lift",
-        "x": 465.095,
-        "y": 391.155,
+        "x": 470.168,
+        "y": 395.511,
         "levels": [
           0,
           1,
@@ -441,8 +441,8 @@
       {
         "id": "lift-front-east",
         "type": "lift",
-        "x": 802.205,
-        "y": 391.155,
+        "x": 816.123,
+        "y": 391.967,
         "levels": [
           0,
           1,
@@ -453,8 +453,8 @@
       {
         "id": "lift-north-centre",
         "type": "lift",
-        "x": 503.315,
-        "y": 217.385,
+        "x": 471.298,
+        "y": 216.873,
         "levels": [
           1,
           2
@@ -464,8 +464,8 @@
       {
         "id": "lift-north-east",
         "type": "lift",
-        "x": 736.305,
-        "y": 217.385,
+        "x": 758.002,
+        "y": 222.7,
         "levels": [
           1,
           2
@@ -475,8 +475,8 @@
       {
         "id": "lift-west",
         "type": "lift",
-        "x": 309.987,
-        "y": 281.594,
+        "x": 309.428,
+        "y": 283.45,
         "levels": [
           2
         ],
@@ -485,8 +485,8 @@
       {
         "id": "wc-centre",
         "type": "wc",
-        "x": 478.222,
-        "y": 217.581,
+        "x": 439.797,
+        "y": 216.932,
         "levels": [
           2
         ],
@@ -495,8 +495,8 @@
       {
         "id": "wc-east",
         "type": "wc",
-        "x": 797.575,
-        "y": 216.487,
+        "x": 816.128,
+        "y": 222.758,
         "levels": [
           2
         ],
@@ -505,8 +505,8 @@
       {
         "id": "stairs-north-centre",
         "type": "stairs",
-        "x": 507.661,
-        "y": 217.279,
+        "x": 501.974,
+        "y": 216.873,
         "levels": [
           2
         ],
@@ -515,8 +515,8 @@
       {
         "id": "stairs-north-east",
         "type": "stairs",
-        "x": 762.027,
-        "y": 216.334,
+        "x": 784.822,
+        "y": 222.758,
         "levels": [
           2
         ],
@@ -525,8 +525,8 @@
       {
         "id": "atm-0",
         "type": "atm",
-        "x": 506.736,
-        "y": 225.043,
+        "x": 489.767,
+        "y": 224.297,
         "levels": [
           2
         ],
@@ -1131,18 +1131,19 @@
       }
     ]
   },
+  "shellPath": "M443.32,406.46h487.1V205.74H84.42c-3.23,.07-6.31,1.37-8.62,3.63-1.82,1.8-3.13,4.05-3.8,6.52-.87,3.72-1.43,7.51-1.67,11.32-.45,5.27-.66,11.47-.66,19.51,.01,9.65,.84,19.28,2.48,28.79,1.85,11.09,4.22,20.25,7.59,21.27l363.58,109.68h0Z",
   "groundDoors": [
     [
-      466.958,
-      410.883
+      527.741,
+      407.185
     ],
     [
-      583.974,
-      411.99
+      678.895,
+      407.185
     ],
     [
-      753.384,
-      410.335
+      839.441,
+      407.185
     ]
   ],
   "busOrigin": [
@@ -1150,24 +1151,24 @@
     205.74
   ],
   "busDoor": [
-    918.698,
-    321.29
+    924.802,
+    323.539
   ],
   "validation": [
     {
       "floor": 0,
-      "maxAnchorError": 0.0,
-      "minJacobian": 0.175896
+      "identicalShell": true,
+      "affineDeterminant": 0.971519
     },
     {
       "floor": 1,
-      "maxAnchorError": 0.0,
-      "minJacobian": 1.0
+      "identicalShell": true,
+      "affineDeterminant": 1.0
     },
     {
       "floor": 2,
-      "maxAnchorError": 0.0,
-      "minJacobian": 0.072927
+      "identicalShell": true,
+      "affineDeterminant": 0.971253
     }
   ]
 }
