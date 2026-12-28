@@ -57,3 +57,8 @@ Wspólny układ, zachowane oryginały w `sources/avenida/`, odtwarzalna geometri
 ## Korekta bryły 09 — 28.12.2026
 
 Jednakowy obrys Avenidy na 0/+1/+2, dopasowanie wnętrz afiniczne zamiast deformacji TPS. Szczegóły: `docs/avenida-layout-v09.md`.
+
+
+## Komunikacja pionowa 10 — 28.12.2026
+
+Wspólne kotwice schodów i wind, stały obrys oraz dopasowane otoczenie przejść. Dodatkowe fotografie parteru identyfikują centralne atrium, hol windy Play/Rainbow i przedsionek autobusowy. Szczegóły: `docs/avenida-layout-v10.md`.

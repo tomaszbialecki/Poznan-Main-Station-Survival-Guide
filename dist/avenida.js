@@ -3,7 +3,7 @@ let mallSelected=null,mallReady=false,mallError=false;
 const mallFloors=[],mallNames={},mallUnits={},stationRenderer=render;
 let mallBoard=null;
 // All floors share one immutable shell and one geographic transform.
-// Interior normalization is affine; stairs never deform the building envelope.
+// Shared circulation anchors register the interiors; the shell remains immutable.
 let mallLayout=null,mallCoreSelected=null;
 const mallFloorMatrices=Array.from({length:3},()=>{
   const left=84.42,right=930.42,top=205.74,bottom=406.46;
@@ -32,9 +32,9 @@ function showMallCore(id){
   const item=facilities[level].find(f=>f.id===id);if(!item)return;
   mallCoreSelected=id;mallSelected=null;for(const marker of svg.querySelectorAll('[data-core]'))marker.classList.toggle('core-selected',marker.dataset.core===id);for(const unit of svg.querySelectorAll('[data-shop].selected'))unit.classList.remove('selected');
   const box=$('#mall-selection');box.replaceChildren();
-  const names={lift:english?'Lift':'Winda',escalator:english?'Escalator':'Schody ruchome'};
-  addText(box,'strong',names[item.type]||id,'place-name');
-  addText(box,'p',english?'Floors matched schematically from the photographed directory. Current access and the exact passage need confirmation.':'Piętra powiązano schematycznie według sfotografowanej tablicy. Dokładny przebieg przejścia i bieżąca dostępność wymagają potwierdzenia.','place-note');
+  const names={lift:english?'Lift':'Winda',escalator:english?'Escalator':'Schody ruchome',stairs:english?'Stairs':'Schody'};
+  addText(box,'strong',english?(names[item.type]||id):(item.label||names[item.type]||id),'place-name');
+  addText(box,'p',item.evidence==='ground_photo_and_directory'?(english?'Ground-floor location identified in the photos; upper floors matched using the directory.':'Położenie na parterze rozpoznano na zdjęciach; wyższe piętra powiązano według tablicy.'):(english?'Shared position matched using the floor directory.':'Wspólne położenie dopasowano według planów na tablicy.'),'place-note');
   const group=document.createElement('div');group.className='core-levels';
   for(const n of item.levels){const button=addText(group,'button',n===0?(english?'Show ground floor':'Pokaż parter'):(english?'Show floor ':'Pokaż poziom ')+floorName(n));button.type='button';button.disabled=n===level;button.onclick=()=>{level=n;render();showMallCore(id)}}box.append(group);
 }
@@ -64,7 +64,7 @@ function drawFacilities(root){
     if(item.levels.length<2)continue;
     const target=[...root.querySelectorAll('.facility')].find(el=>el.getAttribute('transform').startsWith('translate('+item.x+' '+item.y+')'));
     if(!target)continue;target.dataset.core=item.id;target.classList.toggle('core-selected',mallCoreSelected===item.id);target.setAttribute('role','button');target.setAttribute('tabindex','0');
-    target.setAttribute('aria-label',(item.type==='lift'?(english?'Lift':'Winda'):(english?'Escalator':'Schody ruchome'))+' · '+item.levels.map(floorName).join(' ↔ '));
+    target.setAttribute('aria-label',(!english&&item.label?item.label:item.type==='lift'?(english?'Lift':'Winda'):item.type==='stairs'?(english?'Stairs':'Schody'):(english?'Escalator':'Schody ruchome'))+' · '+item.levels.map(floorName).join(' ↔ '));
     target.onclick=()=>showMallCore(item.id);target.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();showMallCore(item.id)}};
   }
   drawMallPortals(root);return size;
@@ -76,9 +76,9 @@ function doorSymbol(){
 }
 function groundFloorDoors(){
   const m=mallFloorMatrices[0], angle=Math.atan2(m.b,m.a)*180/Math.PI-90;
-  return (mallLayout?.groundDoors||[]).map(([px,py])=>{
+  return (mallLayout?.groundDoors||[]).map(([px,py],index)=>{
     const {x,y}=m.transformPoint({x:px,y:py});
-    return `<g class="mall-door" transform="translate(${x} ${y}) rotate(${angle})" fill="none" aria-label="${english?'Doors':'Drzwi'}">${doorSymbol()}</g>`;
+    return `<g class="mall-door" transform="translate(${x} ${y}) rotate(${angle})" fill="none" data-entrance="front-${index}" aria-label="${index===0?(english?'Entrance by Play / Rainbow':'Wejście przy Play / Rainbow'):(english?'Gallery entrance':'Wejście do galerii')}"><title>${index===0?'Play / Rainbow':(english?'Gallery entrance':'Wejście do galerii')}</title>${doorSymbol()}</g>`;
   }).join('');
 }
 function busGeometry(){
@@ -128,5 +128,5 @@ root.insertAdjacentHTML('beforeend',overlays);
 };
 $('#mall-search').oninput=mallResults;$('#focus-mall').onclick=()=>{cameraMall();render()};
 
-async function loadMall(){try{const responses=await Promise.all([fetch('avenida/names.json?v=20261228-09',{cache:'no-cache'}),fetch('avenida/board-2026-12-17.json?v=20261228-09',{cache:'no-cache'}),fetch('avenida/layout.json?v=20261228-09',{cache:'no-cache'}),...Array.from({length:3},(_,i)=>fetch('avenida/level-'+i+'.svg?v=20261228-09',{cache:'no-cache'}))]);if(responses.some(r=>!r.ok))throw Error('Missing floor data');Object.assign(mallNames,await responses[0].json());mallBoard=await responses[1].json();Object.assign(mallUnits,mallBoard.units);mallLayout=await responses[2].json();const raw=await Promise.all(responses.slice(3).map(r=>r.text()));const colors={'#dedde0':'#263443','#c7c8ca':'#263443','#676767':'#8194a5','#d0de97':'#435467','#c5add4':'#435467','#84c2cf':'#435467','#fff':'#eef2f5','#32304e':'#1e2936','#2c304f':'#eef2f5'};for(let i=0;i<3;i++){const doc=new DOMParser().parseFromString(raw[i],'image/svg+xml');if(doc.querySelector('parsererror'))throw Error('Invalid SVG');readFacilities(doc,i);for(const e of doc.querySelectorAll('*')){if(['script','foreignObject','image'].includes(e.localName)){e.remove();continue}for(const a of [...e.attributes])if(a.name.startsWith('on')||a.name.includes('href'))e.removeAttribute(a.name);for(const a of ['fill','stroke'])if(colors[e.getAttribute(a)])e.setAttribute(a,i===0&&e.getAttribute(a)==='#2c304f'?'#1e2936':colors[e.getAttribute(a)]);const id=e.id;if(/^p10(13|16|19)-\d+$/.test(id)){e.dataset.shop=id;e.setAttribute('class','mall-shop');e.setAttribute('role','button');e.setAttribute('tabindex','0');const name=mallNames[id]||(+id.split('-')[1]>=10000?(english?'Service point — see icon':'Punkt usługowy — zobacz ikonę'):(english?'Unit without a description':'Lokal bez opisu'));e.setAttribute('aria-label',mallResultLabel(id,name));const title=doc.createElementNS('http://www.w3.org/2000/svg','title');title.textContent=name;e.append(title)}if(!id.startsWith('avenida-shell-'))e.removeAttribute('id')}mallFloors[i]=doc.documentElement.innerHTML;}mallReady=true;$('#mall-selection').textContent=english?'Choose a floor or tap a unit.':'Wybierz piętro lub dotknij lokalu.';render()}catch(e){mallError=true;$('#mall-selection').textContent=english?'Floor plans could not load. Refresh the page to retry.':'Nie udało się wczytać planów. Odśwież stronę, aby spróbować ponownie.';$('#mall-selection').setAttribute('role','alert')}}
+async function loadMall(){try{const responses=await Promise.all([fetch('avenida/names.json?v=20261228-10',{cache:'no-cache'}),fetch('avenida/board-2026-12-17.json?v=20261228-10',{cache:'no-cache'}),fetch('avenida/layout.json?v=20261228-10',{cache:'no-cache'}),...Array.from({length:3},(_,i)=>fetch('avenida/level-'+i+'.svg?v=20261228-10',{cache:'no-cache'}))]);if(responses.some(r=>!r.ok))throw Error('Missing floor data');Object.assign(mallNames,await responses[0].json());mallBoard=await responses[1].json();Object.assign(mallUnits,mallBoard.units);mallLayout=await responses[2].json();const raw=await Promise.all(responses.slice(3).map(r=>r.text()));const colors={'#dedde0':'#263443','#c7c8ca':'#263443','#676767':'#8194a5','#d0de97':'#435467','#c5add4':'#435467','#84c2cf':'#435467','#fff':'#eef2f5','#32304e':'#1e2936','#2c304f':'#eef2f5'};for(let i=0;i<3;i++){const doc=new DOMParser().parseFromString(raw[i],'image/svg+xml');if(doc.querySelector('parsererror'))throw Error('Invalid SVG');readFacilities(doc,i);for(const e of doc.querySelectorAll('*')){if(['script','foreignObject','image'].includes(e.localName)){e.remove();continue}for(const a of [...e.attributes])if(a.name.startsWith('on')||a.name.includes('href'))e.removeAttribute(a.name);for(const a of ['fill','stroke'])if(colors[e.getAttribute(a)])e.setAttribute(a,i===0&&e.getAttribute(a)==='#2c304f'?'#1e2936':colors[e.getAttribute(a)]);const id=e.id;if(/^p10(13|16|19)-\d+$/.test(id)){e.dataset.shop=id;e.setAttribute('class','mall-shop');e.setAttribute('role','button');e.setAttribute('tabindex','0');const name=mallNames[id]||(+id.split('-')[1]>=10000?(english?'Service point — see icon':'Punkt usługowy — zobacz ikonę'):(english?'Unit without a description':'Lokal bez opisu'));e.setAttribute('aria-label',mallResultLabel(id,name));const title=doc.createElementNS('http://www.w3.org/2000/svg','title');title.textContent=name;e.append(title)}if(!id.startsWith('avenida-shell-'))e.removeAttribute('id')}mallFloors[i]=doc.documentElement.innerHTML;}mallReady=true;$('#mall-selection').textContent=english?'Choose a floor or tap a unit.':'Wybierz piętro lub dotknij lokalu.';render()}catch(e){mallError=true;$('#mall-selection').textContent=english?'Floor plans could not load. Refresh the page to retry.':'Nie udało się wczytać planów. Odśwież stronę, aby spróbować ponownie.';$('#mall-selection').setAttribute('role','alert')}}
 render();loadMall();
