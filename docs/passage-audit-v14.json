@@ -1,0 +1,222 @@
+{
+  "method": "Sampled outlines (0.5 source units), route samples <=0.1 map units; station unit rectangles are conservative bounds. No proof of real-world walkability.",
+  "candidateRoutes": 33,
+  "routesUsingUnsupportedShortcuts": 19,
+  "unsupportedShortcuts": [
+    [
+      "hall",
+      "p5"
+    ],
+    [
+      "p7",
+      "p8"
+    ],
+    [
+      "p9",
+      "p8"
+    ],
+    [
+      "p6",
+      "p5"
+    ],
+    [
+      "p4",
+      "p3"
+    ]
+  ],
+  "routeUnitCollisions": [],
+  "cores": [
+    {
+      "id": "escalator-centre",
+      "code": "S1",
+      "status": "unverified",
+      "offsets": [
+        {
+          "floors": [
+            0,
+            1
+          ],
+          "mapOffset": 19.62
+        },
+        {
+          "floors": [
+            1,
+            2
+          ],
+          "mapOffset": 5.68
+        }
+      ],
+      "unitOverlaps": []
+    },
+    {
+      "id": "escalator-east",
+      "code": "S2",
+      "status": "unverified",
+      "offsets": [
+        {
+          "floors": [
+            0,
+            1
+          ],
+          "mapOffset": 28.12
+        },
+        {
+          "floors": [
+            1,
+            2
+          ],
+          "mapOffset": 3.15
+        }
+      ],
+      "unitOverlaps": []
+    },
+    {
+      "id": "escalator-west",
+      "code": "S3",
+      "status": "unverified",
+      "offsets": [
+        {
+          "floors": [
+            1,
+            2
+          ],
+          "mapOffset": 3.88
+        }
+      ],
+      "unitOverlaps": []
+    },
+    {
+      "id": "lift-front-centre",
+      "code": "W1",
+      "status": "unverified",
+      "offsets": [
+        {
+          "floors": [
+            0,
+            1
+          ],
+          "mapOffset": 26.58
+        },
+        {
+          "floors": [
+            1,
+            2
+          ],
+          "mapOffset": 3.11
+        }
+      ],
+      "unitOverlaps": []
+    },
+    {
+      "id": "lift-front-east",
+      "code": "W2",
+      "status": "unverified",
+      "offsets": [
+        {
+          "floors": [
+            0,
+            1
+          ],
+          "mapOffset": 32.35
+        },
+        {
+          "floors": [
+            1,
+            2
+          ],
+          "mapOffset": 6.57
+        }
+      ],
+      "unitOverlaps": []
+    },
+    {
+      "id": "lift-west",
+      "code": "W3",
+      "status": "unverified",
+      "offsets": [
+        {
+          "floors": [
+            1,
+            2
+          ],
+          "mapOffset": 14.43
+        }
+      ],
+      "unitOverlaps": []
+    },
+    {
+      "id": "stairs-north-centre",
+      "code": "P1",
+      "status": "unverified",
+      "offsets": [
+        {
+          "floors": [
+            1,
+            2
+          ],
+          "mapOffset": 13.83
+        }
+      ],
+      "unitOverlaps": [
+        {
+          "level": 2,
+          "units": [
+            "p1019-29"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stairs-north-east",
+      "code": "P2",
+      "status": "unverified",
+      "offsets": [
+        {
+          "floors": [
+            1,
+            2
+          ],
+          "mapOffset": 8.53
+        }
+      ],
+      "unitOverlaps": []
+    },
+    {
+      "id": "lift-north-centre",
+      "code": "W4",
+      "status": "unverified",
+      "offsets": [
+        {
+          "floors": [
+            1,
+            2
+          ],
+          "mapOffset": 15.1
+        }
+      ],
+      "unitOverlaps": [
+        {
+          "level": 1,
+          "units": [
+            "p1016-38"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lift-north-east",
+      "code": "W5",
+      "status": "unverified",
+      "offsets": [
+        {
+          "floors": [
+            1,
+            2
+          ],
+          "mapOffset": 10.51
+        }
+      ],
+      "unitOverlaps": []
+    }
+  ]
+}

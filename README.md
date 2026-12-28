@@ -6,7 +6,7 @@ Aktualizacja mapy 13: 28.12.2026, na podstawie zdjęć tablicy Avenidy z 17.12.2
 
 ## Dopasowanie poziomów
 
-Wersja 13 ujednolica obrys Avenidy również na −1, rozróżnia tunel od nadziemnego tła i wyróżnia jezdnie Mostu Dworcowego na +1. Legenda opisuje aktywny poziom i przygaszone elementy innych kondygnacji. Układ wnętrz pozostaje bez zmian.
+Wersja 14 ujednolica obrys Avenidy również na −1, rozróżnia tunel od nadziemnego tła i wyróżnia jezdnie Mostu Dworcowego na +1. Legenda opisuje aktywny poziom i przygaszone elementy innych kondygnacji. Układ wnętrz pozostaje bez zmian.
 
 ## Aktualizacja według zdjęć
 
@@ -84,3 +84,7 @@ Zdjęcia punktów orientacyjnych są opcjonalnym dodatkiem na później. Docelow
 ## Dane i prawa
 
 Geometria: © OpenStreetMap contributors, [ODbL](https://www.openstreetmap.org/copyright). Baza pochodna w `dist/station-data.js` podlega ODbL. Szczegóły w `MAP-SOURCES.md`. Plany Avenidy: Avenida / ECE, pobrane z oficjalnego planu 02.11.2026; nie są objęte ODbL ani licencją kodu. Plan hali i antresoli: PKP, osobne prawa do materiału źródłowego. Źródło PDF jest zachowane do odtworzenia geometrii. Nie dołączono zdjęć satelitarnych. Licencja kodu aplikacji pozostaje do decyzji właściciela; nie udzielono ogólnej licencji open source na kod.
+
+## Audyt połączeń — wersja 14
+
+Sprawdzono 33 warianty demonstracyjne: 19 korzystało z pięciu niepotwierdzonych skrótów. Graf nie zawiera kompletnej, zweryfikowanej sieci przejść, dlatego wyznaczanie tras zostało wstrzymane. Kody komunikacji między piętrami służą wyłącznie do porównywania rzutów. Ukryto P1 na +2 i W4 na +1 z powodu kolizji z obrysami lokali. Szczegóły: `docs/passage-audit-v14.md`.

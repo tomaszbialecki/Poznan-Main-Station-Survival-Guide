@@ -77,7 +77,7 @@ def geometry(el):
   return [([[x+rx*math.cos(t),y+ry*math.sin(t)] for t in np.linspace(0,2*math.pi,max(20,int(max(rx,ry)*4)))],True)]
  return []
 
-layout={'version':12,'method':'source_affine_no_icon_deformation','sourceDate':'2026-12-17','metricSurvey':False,'masterBounds':list(MASTER),'cores':CORES,'facilities':{},'units':{},'portals':{}}
+layout={'version':14,'method':'source_affine_no_icon_deformation','sourceDate':'2026-12-17','metricSurvey':False,'masterBounds':list(MASTER),'cores':CORES,'facilities':{},'units':{},'portals':{}}
 board=json.loads((ROOT/'dist/avenida/board-2026-12-17.json').read_text())
 # One immutable envelope, copied verbatim to every floor. No spline deformation.
 master_tree=ET.parse(ROOT/'sources/avenida/level-1.svg')
@@ -93,8 +93,9 @@ layout['photoEvidence']={
 for id,core in CORES.items():
  core['code']={'escalator-centre':'S1','escalator-east':'S2','escalator-west':'S3','lift-front-centre':'W1','lift-front-east':'W2','lift-west':'W3','lift-north-centre':'W4','lift-north-east':'W5','stairs-north-centre':'P1','stairs-north-east':'P2'}[id]
  core['label']={'escalator-centre':'Schody w centralnym atrium','escalator-east':'Schody we wschodnim atrium','escalator-west':'Schody w zachodniej części','lift-front-centre':'Winda przy Play / Rainbow','lift-front-east':'Winda przy wschodnim wejściu','lift-west':'Winda w zachodniej części','stairs-north-centre':'Schody przy parkingu — środek','stairs-north-east':'Schody przy parkingu — wschód','lift-north-centre':'Winda przy parkingu — środek','lift-north-east':'Winda przy parkingu — wschód'}[id]
+ core['connectionStatus']='unverified'
  core['evidence']='ground_photo_and_directory' if id in ['escalator-centre','lift-front-centre'] else 'directory_correspondence'
-layout['connections']=[{'core':id,'from':a,'to':b,'type':core['type'],'status':core['evidence']} for id,core in CORES.items() for a,b in zip(sorted(map(int,core['floors'])),sorted(map(int,core['floors']))[1:])]
+layout['connections']=[{'core':id,'from':a,'to':b,'type':core['type'],'status':'unverified'} for id,core in CORES.items() for a,b in zip(sorted(map(int,core['floors'])),sorted(map(int,core['floors']))[1:])]
 
 for i in range(3):
  source=ET.parse(ROOT/f'sources/avenida/level-{i}.svg').getroot();warp=warps[i]
@@ -130,6 +131,9 @@ for i in range(3):
  for j,f in enumerate(board.get('facilities',{}).get(str(i),[])):
   if f['type']=='atm':
    p=warp([[f['x'],f['y']]])[0];facility.append({'id':f'atm-{j}','type':'atm','x':round(p[0],3),'y':round(p[1],3),'levels':[i],'status':'floor_plan_only'})
+ for f in facility:
+  if len(f['levels'])>1:f['connectionStatus']='unverified'
+  if (i,f['id']) in [(2,'stairs-north-centre'),(1,'lift-north-centre')]:f['geometryStatus']='unit_overlap';f['status']='withheld_geometry_conflict'
  layout['facilities'][str(i)]=facility
  for id,u in board['units'].items():
   if u['level']==i:layout['units'][id]={'code':u['code']}
