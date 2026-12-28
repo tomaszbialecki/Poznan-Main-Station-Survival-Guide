@@ -46,3 +46,6 @@ Ograniczenia: graf nawigacyjny nadal demonstracyjny. Dojście z hali i połącze
 
 ## Avenida unit labels — v06
 164 named units are linked by official SVG IDs; 34 further units are marked as opening soon by the official centre directory (checked 2026-11-02). Labels appear progressively with zoom and avoid collisions; selected named units retain their label. Upcoming units remain selectable with their status. Unknown units are not assigned invented tenants. The approximate geographic registration and existing floor masks still apply.
+
+## Zdjęcia tablicy Avenidy — 17.12.2026
+Aktualizacja 07 (28.12.2026): 180 pozycji z numerami tablicy; metadane w `dist/avenida/board-2026-12-17.json`, ograniczenia i zmiany w `docs/avenida-photo-update-2026-12-17.md`. Godziny nie wynikają ze zdjęć. Współrzędne dodatkowych kiosków i piktogramów są przybliżone.

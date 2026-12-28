@@ -2,7 +2,11 @@
 
 Interaktywna mapa Poznania Głównego inspirowana mapami z gier. Projektujemy dla osoby, która pierwszy raz jest na dworcu, ma kilka minut do odjazdu i nie zna jego układu ani języka polskiego.
 
-[Prywatny podgląd prototypu](https://poznan-main-station-survival-guide.sillyelk40.chatgpt.site)
+Aktualizacja mapy 07: 28.12.2026, na podstawie zdjęć tablicy Avenidy z 17.12.2026. Kod źródłowy jest na `main`; pliki publikowane przez GitHub Pages na `gh-pages`. Starszy podgląd Sites jest osobnym wdrożeniem.
+
+## Aktualizacja według zdjęć
+
+180 lokali i punktów Avenidy ma przypisane nazwy, piętra i numery z tablicy. Wyszukiwanie działa po nazwie lub pełnym numerze (np. `222`, `125b`, `1M`). Uzupełniono gastronomię, kioski, bankomaty i schody ruchome. Zdjęcia nie potwierdzają godzin otwarcia. Szczegóły: `docs/avenida-photo-update-2026-12-17.md`.
 
 ## Obecny stan
 

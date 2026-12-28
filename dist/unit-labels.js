@@ -15,11 +15,11 @@ function drawUnitLabels(){
   if(el.isPointInFill){const point=new DOMPoint(x,y);if(!el.isPointInFill(point)){let best=null;for(let iy=1;iy<10;iy++)for(let ix=1;ix<10;ix++){const q=new DOMPoint(b.x+b.width*ix/10,b.y+b.height*iy/10);if(el.isPointInFill(q)){const d=(q.x-x)**2+(q.y-y)**2;if(!best||d<best.d)best={x:q.x,y:q.y,d}}}if(!best)continue;x=best.x;y=best.y}}
   const anchor=mallFloorMatrices[level].transformPoint({x,y});
   const p=[anchor.x,anchor.y];if(level===1&&insidePolygon(p,bus))continue;
-  const selected=id===mallSelected,name=mallNames[id],width=name.length*font*.56+font,height=font*1.5;
+  const selected=id===mallSelected,name=mallNames[id],width=(name.length+(selected?mallCode(id).length+3:0))*font*.56+font,height=font*1.5;
   if(!selected&&(Math.sqrt(area)*.44*zoom<18||b.width*.45*zoom<Math.min(name.length*5,65)))continue;
   const rect=[p[0]-width/2,p[1]-height/2,p[0]+width/2,p[1]+height/2];
   if(!selected&&occupied.some(r=>rect[0]<r[2]&&rect[2]>r[0]&&rect[1]<r[3]&&rect[3]>r[1]))continue;
-  occupied.push(rect);const text=document.createElementNS(ns,'text');text.setAttribute('x',p[0]);text.setAttribute('y',p[1]);text.setAttribute('font-size',font);text.setAttribute('class',selected?'unit-label selected-label':'unit-label');text.dataset.unitLabel=id;text.textContent=name;labels.append(text);
+  occupied.push(rect);const text=document.createElementNS(ns,'text');text.setAttribute('x',p[0]);text.setAttribute('y',p[1]);text.setAttribute('font-size',font);text.setAttribute('class',selected?'unit-label selected-label':'unit-label');text.dataset.unitLabel=id;text.textContent=name+(selected&&mallCode(id)?' · '+mallCode(id):'');labels.append(text);
  }
 }
 render=function(){unitLabelRenderer();drawUnitLabels()};
