@@ -177,7 +177,7 @@
     <path id="p1016-134" d="M862.46,196.87c-1.7,.34-3.35-.77-3.69-2.47s.77-3.35,2.47-3.69c1.7-.34,3.35,.77,3.69,2.47,.08,.4,.08,.82,0,1.22-.25,1.25-1.22,2.22-2.47,2.47Z" fill="#c5add4" data-enabled="1" />
     <polygon id="p1016-135" points="622.63 372.85 608.42 372.85 608.42 356.64 622.63 353.8 622.63 372.85" fill="#c5add4" data-enabled="1" />
     <circle id="p1016-136" cx="552" cy="356.03" r="3.14" fill="#c5add4" data-enabled="1" />
-  </g>
+  <circle id="p1016-137" cx="739.8" cy="301" r="3.14" fill="#84c2cf" data-enabled="1" /><circle id="p1016-138" cx="892" cy="215" r="3.14" fill="#84c2cf" data-enabled="1" /><circle id="p1016-139" cx="805" cy="323" r="3.14" fill="#84c2cf" data-enabled="1" /></g>
   <g id="service-targets">
     <rect id="p1016-10000" x="788.96" y="377.91" width="26.49" height="26.49" rx="4.64" ry="4.64" fill="#fff" data-enabled="1" />
     <rect id="p1016-10001" x="723.06" y="204.14" width="26.49" height="26.49" rx="4.64" ry="4.64" fill="#fff" data-enabled="1" />

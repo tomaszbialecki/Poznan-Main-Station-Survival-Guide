@@ -1,0 +1,1341 @@
+{
+  "observedAt": "2026-12-17",
+  "transcribedAt": "2026-12-28",
+  "source": {
+    "id": "avenida-board-2026-12-17",
+    "label": "Tablica planu Avenidy · zdjęcia użytkownika",
+    "files": [
+      "IMG_20261217_152052360.jpg",
+      "IMG_20261217_152058162.jpg",
+      "IMG_20261217_152101798.jpg",
+      "IMG_20261217_152103868.jpg",
+      "IMG_20261217_152107590.jpg",
+      "IMG_20261217_152109176.jpg",
+      "IMG_20261217_152642644.jpg",
+      "IMG_20261217_152644726.jpg",
+      "IMG_20261217_152648575.jpg"
+    ]
+  },
+  "note": "Stan tablicy sfotografowanej 17.12.2026; data aktualizacji samej tablicy nieznana. Brak danych o godzinach. Numery tablicy i identyfikatory dawnego planu internetowego to różne systemy.",
+  "parkingLinks": {
+    "1": {
+      "directLabel": "Parking C",
+      "groupLabel": "C–D–E"
+    },
+    "2": {
+      "directLabel": "Parking E",
+      "groupLabel": "C–D–E"
+    }
+  },
+  "units": {
+    "p1013-1": {
+      "name": "IQOS",
+      "level": 0,
+      "code": "001",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1013-2": {
+      "name": "Top Case",
+      "level": 0,
+      "code": "002",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1013-3": {
+      "name": "Bloch Optyk",
+      "level": 0,
+      "code": "003",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1013-4": {
+      "name": "Fotojoker",
+      "level": 0,
+      "code": "004",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1013-5": {
+      "name": "Smoke Shop",
+      "level": 0,
+      "code": "005",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1013-6": {
+      "name": "Itaka",
+      "level": 0,
+      "code": "006",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1013-7": {
+      "name": "Yves Rocher",
+      "level": 0,
+      "code": "007",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1013-8": {
+      "name": "Inspiration Store",
+      "level": 0,
+      "code": "008",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1013-9": {
+      "name": "Jean Louis David",
+      "level": 0,
+      "code": "009",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1013-10": {
+      "name": "Mister Minit",
+      "level": 0,
+      "code": "010",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1013-12": {
+      "name": "Deserownia",
+      "level": 0,
+      "code": "013",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1013-13": {
+      "name": "Five o’clock",
+      "level": 0,
+      "code": "014",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1013-14": {
+      "name": "Marilyn",
+      "level": 0,
+      "code": "015",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1013-15": {
+      "name": "Świat Pierogów",
+      "level": 0,
+      "code": "016",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1013-16": {
+      "name": "Wyjątkowy Prezent",
+      "level": 0,
+      "code": "017",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1013-17": {
+      "name": "TUI Centrum Podróży",
+      "level": 0,
+      "code": "018",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1013-18": {
+      "name": "Dom Wina",
+      "level": 0,
+      "code": "019",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1013-19": {
+      "name": "Rainbow Tours",
+      "level": 0,
+      "code": "020",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1013-21": {
+      "name": "Play",
+      "level": 0,
+      "code": "021",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1013-22": {
+      "name": "T-Mobile",
+      "level": 0,
+      "code": "022",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1013-23": {
+      "name": "Orange",
+      "level": 0,
+      "code": "023",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1013-24": {
+      "name": "Plus GSM",
+      "level": 0,
+      "code": "024",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1013-25": {
+      "name": "Apteka",
+      "level": 0,
+      "code": "025",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1013-26": {
+      "name": "MyOrlen",
+      "level": 0,
+      "code": "026",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1013-28": {
+      "name": "KFD",
+      "level": 0,
+      "code": "028",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1013-29": {
+      "name": "Fonx",
+      "level": 0,
+      "code": "029",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1013-30": {
+      "name": "Cloud Shop",
+      "level": 0,
+      "code": "030",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1013-31": {
+      "name": "Coral Travel",
+      "level": 0,
+      "code": "031",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1013-32": {
+      "name": "Kantor Przemeks",
+      "level": 0,
+      "code": "032",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1013-33": {
+      "name": "Paris Optique",
+      "level": 0,
+      "code": "033",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1013-34": {
+      "name": "Lidl",
+      "level": 0,
+      "code": "034",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1013-35": {
+      "name": "Calypso Fitness",
+      "level": 0,
+      "code": "035",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1013-36": {
+      "name": "Rossmann",
+      "level": 0,
+      "code": "035a",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1013-37": {
+      "name": "Empik",
+      "level": 0,
+      "code": "036",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1013-38": {
+      "name": "TK Maxx",
+      "level": 0,
+      "code": "037",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1013-39": {
+      "name": "Tchibo",
+      "level": 0,
+      "code": "038",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1013-40": {
+      "name": "iSpot",
+      "level": 0,
+      "code": "039",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1013-41": {
+      "name": "Ksisters",
+      "level": 0,
+      "code": "040",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1013-42": {
+      "name": "VeloBank",
+      "level": 0,
+      "code": "041",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1013-43": {
+      "name": "Żabka",
+      "level": 0,
+      "code": "042",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1013-44": {
+      "name": "Aquael",
+      "level": 0,
+      "code": "043",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1013-45": {
+      "name": "Super-Pharm",
+      "level": 0,
+      "code": "044",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1013-46": {
+      "name": "Covrig",
+      "level": 0,
+      "code": "045",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1013-47": {
+      "name": "Gorąco Polecam",
+      "level": 0,
+      "code": "046",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1013-49": {
+      "name": "Żabka",
+      "level": 0,
+      "code": "047",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1013-55": {
+      "name": "Sindbad",
+      "level": 0,
+      "code": "0A",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1013-54": {
+      "name": "Bank Millennium",
+      "level": 0,
+      "code": "0B",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1013-53": {
+      "name": "mBank",
+      "level": 0,
+      "code": "0D",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1013-63": {
+      "name": "ING",
+      "level": 0,
+      "code": "0E",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1013-70": {
+      "name": "Kwiaciarnia Zielony Zakątek",
+      "level": 0,
+      "code": "0F",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1013-68": {
+      "name": "Fonx",
+      "level": 0,
+      "code": "0H",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1013-71": {
+      "name": "Vezzi",
+      "level": 0,
+      "code": "0I",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1013-64": {
+      "name": "Totalizator Sportowy",
+      "level": 0,
+      "code": "0J",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1013-69": {
+      "name": "Piekarnia Grochola",
+      "level": 0,
+      "code": "0K",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1016-1": {
+      "name": "SO! Coffee",
+      "level": 1,
+      "code": "101",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1016-2": {
+      "name": "Reserved",
+      "level": 1,
+      "code": "102",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1016-3": {
+      "name": "W. Kruk",
+      "level": 1,
+      "code": "103",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1016-4": {
+      "name": "Douglas",
+      "level": 1,
+      "code": "104",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1016-5": {
+      "name": "Stradivarius",
+      "level": 1,
+      "code": "105",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1016-6": {
+      "name": "Verona",
+      "level": 1,
+      "code": "106",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1016-130": {
+      "name": "Mohito",
+      "level": 1,
+      "code": "108",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1016-135": {
+      "name": "Anex Tour",
+      "level": 1,
+      "code": "109",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1016-10": {
+      "name": "Vistula",
+      "level": 1,
+      "code": "110",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1016-11": {
+      "name": "Grey Wolf",
+      "level": 1,
+      "code": "111",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1016-12": {
+      "name": "Ochnik",
+      "level": 1,
+      "code": "112",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1016-15": {
+      "name": "Hebe",
+      "level": 1,
+      "code": "115",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1016-18": {
+      "name": "Pandora",
+      "level": 1,
+      "code": "118",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1016-19": {
+      "name": "New Yorker",
+      "level": 1,
+      "code": "119",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1016-24": {
+      "name": "4F",
+      "level": 1,
+      "code": "124",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1016-25": {
+      "name": "Homla",
+      "level": 1,
+      "code": "125",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1016-26": {
+      "name": "HalfPrice",
+      "level": 1,
+      "code": "125a",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1016-127": {
+      "name": "Lulu Cafe",
+      "level": 1,
+      "code": "125b",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1016-30": {
+      "name": "Sinsay",
+      "level": 1,
+      "code": "132",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1016-32": {
+      "name": "dm",
+      "level": 1,
+      "code": "133",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1016-33": {
+      "name": "Mango",
+      "level": 1,
+      "code": "135",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1016-35": {
+      "name": "Wojas",
+      "level": 1,
+      "code": "137",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1016-36": {
+      "name": "Diverse",
+      "level": 1,
+      "code": "138",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1016-37": {
+      "name": "Mi Store",
+      "level": 1,
+      "code": "139",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1016-38": {
+      "name": "Terranova",
+      "level": 1,
+      "code": "140",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1016-39": {
+      "name": "Sephora",
+      "level": 1,
+      "code": "141",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1016-126": {
+      "name": "Medicine",
+      "level": 1,
+      "code": "143",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1016-45": {
+      "name": "JD Sports",
+      "level": 1,
+      "code": "144",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1016-46": {
+      "name": "Bershka",
+      "level": 1,
+      "code": "147",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1016-47": {
+      "name": "Pull&Bear",
+      "level": 1,
+      "code": "148",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1016-48": {
+      "name": "Foot Locker",
+      "level": 1,
+      "code": "149",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1016-49": {
+      "name": "Carry",
+      "level": 1,
+      "code": "150",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1016-50": {
+      "name": "Venezia",
+      "level": 1,
+      "code": "151",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1016-51": {
+      "name": "House",
+      "level": 1,
+      "code": "152",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1016-52": {
+      "name": "Briju",
+      "level": 1,
+      "code": "153",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1016-53": {
+      "name": "Calzedonia",
+      "level": 1,
+      "code": "154",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1016-54": {
+      "name": "Relay",
+      "level": 1,
+      "code": "155",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1016-55": {
+      "name": "Kodano",
+      "level": 1,
+      "code": "156",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1016-56": {
+      "name": "Piekarnia Natura",
+      "level": 1,
+      "code": "157",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1016-57": {
+      "name": "Świat Książki",
+      "level": 1,
+      "code": "157b",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1016-124": {
+      "name": "McDonald’s / McCafé",
+      "level": 1,
+      "code": "158",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1016-60": {
+      "name": "Bijou Brigitte",
+      "level": 1,
+      "code": "160",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1016-62": {
+      "name": "Vision Express",
+      "level": 1,
+      "code": "161",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1016-63": {
+      "name": "Apart Exclusive",
+      "level": 1,
+      "code": "162",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1016-64": {
+      "name": "Strefa Rozrywki",
+      "level": 1,
+      "code": "163",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1016-65": {
+      "name": "H&M",
+      "level": 1,
+      "code": "165",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1016-67": {
+      "name": "Tous",
+      "level": 1,
+      "code": "166",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1016-68": {
+      "name": "Ania Kruk",
+      "level": 1,
+      "code": "167",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1016-69": {
+      "name": "Lech Poznań",
+      "level": 1,
+      "code": "168",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1016-70": {
+      "name": "Join Up",
+      "level": 1,
+      "code": "169",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1016-71": {
+      "name": "Castorama",
+      "level": 1,
+      "code": "170",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1016-73": {
+      "name": "Pako Lorente",
+      "level": 1,
+      "code": "171",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1016-118": {
+      "name": "Dalia",
+      "level": 1,
+      "code": "172a",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1016-119": {
+      "name": "Family Optic",
+      "level": 1,
+      "code": "172b",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1016-75": {
+      "name": "Hdrèy",
+      "level": 1,
+      "code": "173",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1016-76": {
+      "name": "Nanu-Nana",
+      "level": 1,
+      "code": "174",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1016-77": {
+      "name": "Apart",
+      "level": 1,
+      "code": "175",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1016-96": {
+      "name": "Yes",
+      "level": 1,
+      "code": "194",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1016-97": {
+      "name": "Intimissimi",
+      "level": 1,
+      "code": "195",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1016-98": {
+      "name": "Office Shoes",
+      "level": 1,
+      "code": "196",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1016-99": {
+      "name": "Rituals",
+      "level": 1,
+      "code": "197",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1016-100": {
+      "name": "Wittchen",
+      "level": 1,
+      "code": "198",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1016-101": {
+      "name": "Ryłko",
+      "level": 1,
+      "code": "199",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1016-102": {
+      "name": "Triumph",
+      "level": 1,
+      "code": "199a",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1016-104": {
+      "name": "Kamalion",
+      "level": 1,
+      "code": "199b",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1016-105": {
+      "name": "Ziaja Dla Ciebie",
+      "level": 1,
+      "code": "199c",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1016-106": {
+      "name": "Bloch/1995",
+      "level": 1,
+      "code": "199d",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1016-107": {
+      "name": "Swiss",
+      "level": 1,
+      "code": "199e",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1016-108": {
+      "name": "Fotele masujące",
+      "level": 1,
+      "code": "1A",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1016-129": {
+      "name": "Soczewkomat",
+      "level": 1,
+      "code": "1B",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1016-132": {
+      "name": "Golden Rose",
+      "level": 1,
+      "code": "1C",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1016-131": {
+      "name": "Sorvella",
+      "level": 1,
+      "code": "1D",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1016-137": {
+      "name": "Bitcoin",
+      "level": 1,
+      "code": "1E",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_approximate_anchor"
+    },
+    "p1016-112": {
+      "name": "Wyjątkowy Prezent",
+      "level": 1,
+      "code": "1F",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1016-110": {
+      "name": "Telakces.com",
+      "level": 1,
+      "code": "1G",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1016-116": {
+      "name": "Fotobudka",
+      "level": 1,
+      "code": "1H",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1016-128": {
+      "name": "Costa Coffee",
+      "level": 1,
+      "code": "1I",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1016-109": {
+      "name": "Fonx",
+      "level": 1,
+      "code": "1J",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1016-113": {
+      "name": "epapierosy.pl",
+      "level": 1,
+      "code": "1K",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1016-138": {
+      "name": "Mochimat",
+      "level": 1,
+      "code": "1L",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_approximate_anchor"
+    },
+    "p1016-139": {
+      "name": "Inglot",
+      "level": 1,
+      "code": "1M",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_approximate_anchor"
+    },
+    "p1019-1": {
+      "name": "Reserved Kids",
+      "level": 2,
+      "code": "202",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1019-12": {
+      "name": "Lee Wrangler",
+      "level": 2,
+      "code": "214",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1019-13": {
+      "name": "Big Star",
+      "level": 2,
+      "code": "215",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1019-85": {
+      "name": "Dealz",
+      "level": 2,
+      "code": "218",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1019-17": {
+      "name": "Pepco",
+      "level": 2,
+      "code": "221",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1019-18": {
+      "name": "x-kom",
+      "level": 2,
+      "code": "222",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1019-19": {
+      "name": "SportsDirect",
+      "level": 2,
+      "code": "225",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1019-21": {
+      "name": "Media Markt",
+      "level": 2,
+      "code": "226",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1019-96": {
+      "name": "Action",
+      "level": 2,
+      "code": "229",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1019-24": {
+      "name": "KiK",
+      "level": 2,
+      "code": "230",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1019-26": {
+      "name": "Smyk",
+      "level": 2,
+      "code": "232",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1019-27": {
+      "name": "BoBoQ",
+      "level": 2,
+      "code": "233",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1019-28": {
+      "name": "Pizza Hut",
+      "level": 2,
+      "code": "234",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1019-29": {
+      "name": "Express Marché",
+      "level": 2,
+      "code": "235",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1019-30": {
+      "name": "Thai Wok",
+      "level": 2,
+      "code": "236",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1019-31": {
+      "name": "Sevi Kebab",
+      "level": 2,
+      "code": "237",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1019-32": {
+      "name": "KFC Go",
+      "level": 2,
+      "code": "238",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1019-33": {
+      "name": "Salad Story",
+      "level": 2,
+      "code": "239",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1019-34": {
+      "name": "McDonald’s",
+      "level": 2,
+      "code": "240",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1019-36": {
+      "name": "Deichmann",
+      "level": 2,
+      "code": "242",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1019-91": {
+      "name": "worldbox",
+      "level": 2,
+      "code": "244",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1019-40": {
+      "name": "eobuwie",
+      "level": 2,
+      "code": "246",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1019-41": {
+      "name": "CCC",
+      "level": 2,
+      "code": "247",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1019-42": {
+      "name": "Søstrene Grene",
+      "level": 2,
+      "code": "248",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1019-100": {
+      "name": "Cropp",
+      "level": 2,
+      "code": "250",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1019-84": {
+      "name": "Berlin Döner Kebap",
+      "level": 2,
+      "code": "251",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1019-45": {
+      "name": "Subway",
+      "level": 2,
+      "code": "252",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1019-46": {
+      "name": "Pasibus",
+      "level": 2,
+      "code": "253",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1019-47": {
+      "name": "Lepione",
+      "level": 2,
+      "code": "254",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1019-48": {
+      "name": "Burger King",
+      "level": 2,
+      "code": "255",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1019-49": {
+      "name": "KFC",
+      "level": 2,
+      "code": "256",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1019-50": {
+      "name": "Salad Story",
+      "level": 2,
+      "code": "257",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1019-81": {
+      "name": "Crazy Bubble",
+      "level": 2,
+      "code": "258",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1019-51": {
+      "name": "H&M",
+      "level": 2,
+      "code": "259",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1019-52": {
+      "name": "Reserved Man",
+      "level": 2,
+      "code": "260",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1019-87": {
+      "name": "Adidas",
+      "level": 2,
+      "code": "264",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1019-64": {
+      "name": "Grycan",
+      "level": 2,
+      "code": "271",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1019-69": {
+      "name": "Cukiernia Sowa",
+      "level": 2,
+      "code": "280",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1019-70": {
+      "name": "Żabka",
+      "level": 2,
+      "code": "281a",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1019-89": {
+      "name": "Express Oriental",
+      "level": 2,
+      "code": "281b",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1019-79": {
+      "name": "Telakces.com",
+      "level": 2,
+      "code": "2A",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1019-104": {
+      "name": "So Much Matcha",
+      "level": 2,
+      "code": "2B",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1019-105": {
+      "name": "Olimp Store",
+      "level": 2,
+      "code": "2C",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1019-102": {
+      "name": "Sushi Point",
+      "level": 2,
+      "code": "2D",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    },
+    "p1019-93": {
+      "name": "Starbucks",
+      "level": 2,
+      "code": "2E",
+      "source": "avenida-board-2026-12-17",
+      "locationStatus": "board_matched"
+    }
+  },
+  "facilities": {
+    "0": [
+      {
+        "type": "atm",
+        "x": 542,
+        "y": 355
+      },
+      {
+        "type": "atm",
+        "x": 849,
+        "y": 385
+      }
+    ],
+    "1": [
+      {
+        "type": "atm",
+        "x": 479,
+        "y": 219
+      },
+      {
+        "type": "atm",
+        "x": 740,
+        "y": 315
+      }
+    ],
+    "2": [
+      {
+        "type": "atm",
+        "x": 490,
+        "y": 228
+      },
+      {
+        "type": "escalator",
+        "x": 264,
+        "y": 310
+      },
+      {
+        "type": "escalator",
+        "x": 506,
+        "y": 348
+      },
+      {
+        "type": "escalator",
+        "x": 793,
+        "y": 330
+      }
+    ]
+  },
+  "facilityNote": "Uzupełniające piktogramy odtworzone orientacyjnie ze zdjęcia tablicy, w układzie planu SVG; bez potwierdzenia połączeń pionowych."
+}

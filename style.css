@@ -38,3 +38,5 @@ main{height:calc(100vh - 100px);min-height:720px}aside{overflow-y:auto;scrollbar
     white-space: nowrap;
   }
 }
+
+.place-unit-code{display:inline-block;margin:.6rem 0 .2rem;padding:.3rem .6rem;border:1px solid #e6c96f;border-radius:.35rem;color:#e6c96f;font-weight:700}
