@@ -77,7 +77,7 @@ def geometry(el):
   return [([[x+rx*math.cos(t),y+ry*math.sin(t)] for t in np.linspace(0,2*math.pi,max(20,int(max(rx,ry)*4)))],True)]
  return []
 
-layout={'version':14,'method':'source_affine_no_icon_deformation','sourceDate':'2026-12-17','metricSurvey':False,'masterBounds':list(MASTER),'cores':CORES,'facilities':{},'units':{},'portals':{}}
+layout={'version':15,'method':'source_affine_no_icon_deformation','sourceDate':'2026-12-17','metricSurvey':False,'masterBounds':list(MASTER),'cores':CORES,'facilities':{},'units':{},'portals':{}}
 board=json.loads((ROOT/'dist/avenida/board-2026-12-17.json').read_text())
 # One immutable envelope, copied verbatim to every floor. No spline deformation.
 master_tree=ET.parse(ROOT/'sources/avenida/level-1.svg')
@@ -142,7 +142,8 @@ for i in range(3):
  else:layout['portals']['0']=[]
 # Preserve source-based exterior door references in the registered frame.
 layout['groundDoors']=[[float(normalize([[x,409.17]],0)[0,0]),406.46] for x in [528,678.4,838.145]]
-layout['busOrigin']=[930.42,205.74];layout['busDoor']=[930.42,round(float(normalize([[923.08,323.39]],0)[0,1]),3)]
+layout['busOrigin']=[930.42,205.74];layout['busDoor']=[930.42,277.0]
+layout['busTerminal']={'id':'bus-terminal','level':0,'bounds':[893.848,247.52,36.572,54.133],'entrance':[930.42,277.0],'nearbyBays':[3,4],'positionStatus':'approximate_photo_and_user_reference','sourcePhotos':['IMG_20261217_152103868.jpg','IMG_20261217_152805408.jpg']}
 # Validate geometric fidelity, not forced agreement between decorative icons.
 checks=[]
 for i in range(3):

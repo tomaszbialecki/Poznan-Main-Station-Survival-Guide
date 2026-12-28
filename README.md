@@ -88,3 +88,7 @@ Geometria: © OpenStreetMap contributors, [ODbL](https://www.openstreetmap.org/c
 ## Audyt połączeń — wersja 14
 
 Sprawdzono 33 warianty demonstracyjne: 19 korzystało z pięciu niepotwierdzonych skrótów. Graf nie zawiera kompletnej, zweryfikowanej sieci przejść, dlatego wyznaczanie tras zostało wstrzymane. Kody komunikacji między piętrami służą wyłącznie do porównywania rzutów. Ukryto P1 na +2 i W4 na +1 z powodu kolizji z obrysami lokali. Szczegóły: `docs/passage-audit-v14.md`.
+
+## Dworzec autobusowy — wersja 15
+
+Dodano poczekalnię i kasy obok Super-Pharm oraz wejście zewnętrzne przed Covrig, orientacyjnie naprzeciw stanowisk 3–4. Strefa ma kartę, wyszukiwanie i przybliżenie. Szczegóły: `docs/bus-terminal-v15.md`.

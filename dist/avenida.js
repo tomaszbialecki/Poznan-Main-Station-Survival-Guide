@@ -2,6 +2,7 @@
 let mallSelected=null,mallReady=false,mallError=false;
 const mallFloors=[],mallNames={},mallUnits={},stationRenderer=render;
 let mallBoard=null;
+mallNames['bus-terminal']='Dworzec autobusowy · poczekalnia i kasy';
 // All floors share one immutable shell and one geographic transform.
 // Preserve source interiors and landing positions; never warp rooms to icons.
 let mallLayout=null,mallCoreSelected=null;
@@ -12,7 +13,7 @@ const mallFloorMatrices=Array.from({length:3},()=>{
   return new DOMMatrix([a,b,c,d,westX-a*left-c*top,westY-b*left-d*top]);
 });
 const stationUnitLevels={};
-const mallFloorOf=id=>id.startsWith('pkp-')?stationUnitLevels[id]:({'1013':0,'1016':1,'1019':2})[id.slice(1,5)];
+const mallFloorOf=id=>id==='bus-terminal'?0:id.startsWith('pkp-')?stationUnitLevels[id]:({'1013':0,'1016':1,'1019':2})[id.slice(1,5)];
 const floorName=n=>n===0?(english?'Ground floor':'Parter'):(n>0?'+':'')+n;
 function cameraMall(){zoom=2;pan=[(525-410)*zoom,(360-385)*zoom]}
 function unitName(id){return mallNames[id]||(+id.split('-')[1]>=10000?(english?'Service point — see icon':'Punkt usługowy — zobacz ikonę'):(english?'Unit without a description':'Lokal bez opisu'))}
@@ -63,6 +64,19 @@ function drawFacilities(root){
   }
   return size;
 }
+function busTerminalCard(){
+ const box=$('#mall-selection');box.replaceChildren();
+ addText(box,'strong',english?'Bus station · waiting room and ticket office':'Dworzec autobusowy · poczekalnia i kasy','place-name');
+ addText(box,'div',english?'Ground floor · external entrance':'Parter · wejście od zewnątrz','place-floor');
+ addText(box,'p',english?'Entrance beside Super-Pharm, before Covrig, approximately opposite bays 3–4.':'Wejście obok Super-Pharm, przed Covrig, orientacyjnie naprzeciw stanowisk 3–4.','place-note');
+ addText(box,'p',english?'Location follows the photographed directory and your site reference. The waiting-room area and doorway position are approximate.':'Położenie według fotografii tablicy i wskazania z miejsca. Zasięg poczekalni i położenie drzwi są orientacyjne.','place-note');
+}
+function busTerminalGeometry(){
+ const t=mallLayout?.busTerminal;if(!t)return '';
+ const [x,y,w,h]=t.bounds,m=mallFloorMatrices[0];
+ const label=english?'BUS STATION':'DWORZEC AUTOBUSOWY';
+ return `<g class="bus-terminal" data-poi="bus-terminal" role="button" tabindex="0" aria-label="${label} · ${english?'waiting room, ticket office and external entrance near bays 3–4':'poczekalnia, kasy i wejście od stanowisk 3–4'}" transform="matrix(${m.a} ${m.b} ${m.c} ${m.d} ${m.e} ${m.f})"><title>${label}</title><rect x="${x}" y="${y}" width="${w}" height="${h}" fill="#35525e" stroke="#8bc8ce" stroke-width=".7" stroke-dasharray="2 1.5"/><g fill="#d5eff0" text-anchor="middle" pointer-events="none"><text x="${x+w/2}" y="${y+15}" font-size="6.7">${english?'BUS':'DWORZEC'}</text><text x="${x+w/2}" y="${y+23}" font-size="5.1">${english?'STATION':'AUTOBUSOWY'}</text><text x="${x+w/2}" y="${y+38}" font-size="5.5">${english?'WAITING ROOM':'POCZEKALNIA'}</text><text x="${x+w/2}" y="${y+45}" font-size="5.5">${english?'TICKETS':'KASY'}</text></g></g>`;
+}
 function doorSymbol(){
   return `<path d="M-1.6 -3.8H3V3.8H-1.6Z" fill="#263443"/>
       <path d="M0 -4.5V-3.7H3.7 M0 4.5V3.7H3.7" stroke="#e0e9ef" stroke-width=".65"/>
@@ -80,7 +94,7 @@ function busGeometry(){
   const m=mallFloorMatrices[0], origin=m.transformPoint({x:mallLayout.busOrigin[0],y:mallLayout.busOrigin[1]});
   const sx=Math.hypot(m.a,m.b),sy=Math.hypot(m.c,m.d);
   const x=(mallLayout.busDoor[0]-mallLayout.busOrigin[0])*sx, y=(mallLayout.busDoor[1]-mallLayout.busOrigin[1])*sy;
-  const door=english?'Bus terminal doors':'Drzwi na plac autobusowy';
+  const door=english?'External bus station entrance · opposite bays 3–4':'Wejście zewnętrzne do dworca autobusowego · naprzeciw stanowisk 3–4';
   let s=`<g class="bus-bays" transform="matrix(${m.a/sx} ${m.b/sx} ${m.c/sy} ${m.d/sy} ${origin.x} ${origin.y})">
     <g fill="none" stroke-linejoin="round">
       <path d="M10 93V25 Q10 12 25 12H78 M46 97V36 Q46 22 70 22H79" stroke="#718aa3" opacity=".09" stroke-width="10"/>
@@ -88,7 +102,7 @@ function busGeometry(){
       <path d="M28 93V38 M48 27Q52 21 70 21H78" stroke="#8296a7" stroke-width=".45" stroke-dasharray="3 3"/>
       <path d="M0 5H2V49H0 M0 58H2V92" stroke="#8194a5" stroke-width=".55"/>
     </g>
-    <g transform="translate(${x} ${y})" aria-label="${door}" fill="none">
+    <g transform="translate(${x} ${y})" data-entrance="bus-terminal-external" aria-label="${door}" fill="none">
       ${doorSymbol()}
       <path d="M4 -2.5H28 M32 -2.5H40 M4 2.5H28 M32 2.5H40" stroke="#c3cfda" stroke-width=".62" stroke-dasharray=".8 1.1"/>
     </g>`;
@@ -117,7 +131,7 @@ if(level>=0&&level<=2&&mallReady){
 if(!mallReady)$('#mall-selection').textContent=mallError?(english?'Floor plans failed to load. Refresh to retry.':'Nie udało się wczytać planów. Odśwież stronę.'):(english?'Loading floor plans…':'Wczytywanie planów…');
 let overlays='';if(level===0&&mallLayout){
   root.querySelector('[data-building="bus"]')?.remove();
-  overlays+=groundFloorDoors()+busGeometry()+zoneLabel(576,509,english?'BUS TERMINAL':'DWORZEC AUTOBUSOWY',english?'19 bays · schematic':'19 stanowisk · schemat');
+  overlays+=groundFloorDoors()+busTerminalGeometry()+busGeometry()+zoneLabel(576,509,english?'BUS TERMINAL':'DWORZEC AUTOBUSOWY',english?'19 bays · schematic':'19 stanowisk · schemat');
   overlays+=zoneLabel(259,356,'P A–B',english?'2 levels · interior plan missing':'2 poziomy · brak rzutu wnętrz');}
 
 
@@ -126,8 +140,9 @@ let overlays='';if(level===0&&mallLayout){
 // Keep the station hall footprint visible on its own level.
 if(level===1){const h=STATION.buildings.find(b=>b.kind==='hall');overlays+=`<polygon points="${pts(h.points)}" fill="#435467" stroke="#9aabba" stroke-width="1"/>`+zoneLabel(566,354,english?'STATION HALL':'HALA DWORCA');}
 root.insertAdjacentHTML('beforeend',overlays);
+const terminal=root.querySelector('[data-poi="bus-terminal"]');if(terminal){terminal.onclick=()=>selectMall('bus-terminal');terminal.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();selectMall('bus-terminal')}}}
 };
 $('#mall-search').oninput=mallResults;$('#focus-mall').onclick=()=>{cameraMall();render()};
 
-async function loadMall(){try{const responses=await Promise.all([fetch('avenida/names.json?v=20261228-14',{cache:'no-cache'}),fetch('avenida/board-2026-12-17.json?v=20261228-14',{cache:'no-cache'}),fetch('avenida/layout.json?v=20261228-14',{cache:'no-cache'}),...Array.from({length:3},(_,i)=>fetch('avenida/level-'+i+'.svg?v=20261228-14',{cache:'no-cache'}))]);if(responses.some(r=>!r.ok))throw Error('Missing floor data');Object.assign(mallNames,await responses[0].json());mallBoard=await responses[1].json();Object.assign(mallUnits,mallBoard.units);mallLayout=await responses[2].json();const raw=await Promise.all(responses.slice(3).map(r=>r.text()));const colors={'#dedde0':'#263443','#c7c8ca':'#263443','#676767':'#8194a5','#d0de97':'#435467','#c5add4':'#435467','#84c2cf':'#435467','#fff':'#eef2f5','#32304e':'#1e2936','#2c304f':'#eef2f5'};for(let i=0;i<3;i++){const doc=new DOMParser().parseFromString(raw[i],'image/svg+xml');if(doc.querySelector('parsererror'))throw Error('Invalid SVG');readFacilities(doc,i);for(const e of doc.querySelectorAll('*')){if(['script','foreignObject','image'].includes(e.localName)){e.remove();continue}for(const a of [...e.attributes])if(a.name.startsWith('on')||a.name.includes('href'))e.removeAttribute(a.name);for(const a of ['fill','stroke'])if(colors[e.getAttribute(a)])e.setAttribute(a,i===0&&e.getAttribute(a)==='#2c304f'?'#1e2936':colors[e.getAttribute(a)]);const id=e.id;if(/^p10(13|16|19)-\d+$/.test(id)){e.dataset.shop=id;e.setAttribute('class','mall-shop');e.setAttribute('role','button');e.setAttribute('tabindex','0');const name=mallNames[id]||(+id.split('-')[1]>=10000?(english?'Service point — see icon':'Punkt usługowy — zobacz ikonę'):(english?'Unit without a description':'Lokal bez opisu'));e.setAttribute('aria-label',mallResultLabel(id,name));const title=doc.createElementNS('http://www.w3.org/2000/svg','title');title.textContent=name;e.append(title)}if(!id.startsWith('avenida-shell-'))e.removeAttribute('id')}mallFloors[i]=doc.documentElement.innerHTML;}mallReady=true;$('#mall-selection').textContent=english?'Choose a floor or tap a unit.':'Wybierz piętro lub dotknij lokalu.';render()}catch(e){mallError=true;$('#mall-selection').textContent=english?'Floor plans could not load. Refresh the page to retry.':'Nie udało się wczytać planów. Odśwież stronę, aby spróbować ponownie.';$('#mall-selection').setAttribute('role','alert')}}
+async function loadMall(){try{const responses=await Promise.all([fetch('avenida/names.json?v=20261228-15',{cache:'no-cache'}),fetch('avenida/board-2026-12-17.json?v=20261228-15',{cache:'no-cache'}),fetch('avenida/layout.json?v=20261228-15',{cache:'no-cache'}),...Array.from({length:3},(_,i)=>fetch('avenida/level-'+i+'.svg?v=20261228-15',{cache:'no-cache'}))]);if(responses.some(r=>!r.ok))throw Error('Missing floor data');Object.assign(mallNames,await responses[0].json());mallBoard=await responses[1].json();Object.assign(mallUnits,mallBoard.units);mallLayout=await responses[2].json();const raw=await Promise.all(responses.slice(3).map(r=>r.text()));const colors={'#dedde0':'#263443','#c7c8ca':'#263443','#676767':'#8194a5','#d0de97':'#435467','#c5add4':'#435467','#84c2cf':'#435467','#fff':'#eef2f5','#32304e':'#1e2936','#2c304f':'#eef2f5'};for(let i=0;i<3;i++){const doc=new DOMParser().parseFromString(raw[i],'image/svg+xml');if(doc.querySelector('parsererror'))throw Error('Invalid SVG');readFacilities(doc,i);for(const e of doc.querySelectorAll('*')){if(['script','foreignObject','image'].includes(e.localName)){e.remove();continue}for(const a of [...e.attributes])if(a.name.startsWith('on')||a.name.includes('href'))e.removeAttribute(a.name);for(const a of ['fill','stroke'])if(colors[e.getAttribute(a)])e.setAttribute(a,i===0&&e.getAttribute(a)==='#2c304f'?'#1e2936':colors[e.getAttribute(a)]);const id=e.id;if(/^p10(13|16|19)-\d+$/.test(id)){e.dataset.shop=id;e.setAttribute('class','mall-shop');e.setAttribute('role','button');e.setAttribute('tabindex','0');const name=mallNames[id]||(+id.split('-')[1]>=10000?(english?'Service point — see icon':'Punkt usługowy — zobacz ikonę'):(english?'Unit without a description':'Lokal bez opisu'));e.setAttribute('aria-label',mallResultLabel(id,name));const title=doc.createElementNS('http://www.w3.org/2000/svg','title');title.textContent=name;e.append(title)}if(!id.startsWith('avenida-shell-'))e.removeAttribute('id')}mallFloors[i]=doc.documentElement.innerHTML;}mallReady=true;$('#mall-selection').textContent=english?'Choose a floor or tap a unit.':'Wybierz piętro lub dotknij lokalu.';render()}catch(e){mallError=true;$('#mall-selection').textContent=english?'Floor plans could not load. Refresh the page to retry.':'Nie udało się wczytać planów. Odśwież stronę, aby spróbować ponownie.';$('#mall-selection').setAttribute('role','alert')}}
 render();loadMall();
