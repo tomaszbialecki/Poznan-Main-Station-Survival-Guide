@@ -46,3 +46,6 @@ main{height:calc(100vh - 100px);min-height:720px}aside{overflow-y:auto;scrollbar
 .facility.core-selected>rect{stroke:#e6c96f;stroke-width:2.5}
 
 .mall-shop{stroke:#8194a5;stroke-width:.65}
+
+.core-code{font-size:11px;font-weight:800;fill:#c6eee3;stroke:#152331;stroke-width:3px;paint-order:stroke;pointer-events:none}
+.facility.core-selected>rect{stroke:#b9efdf}

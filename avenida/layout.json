@@ -1,5 +1,5 @@
 {
-  "version": 11,
+  "version": 12,
   "method": "source_affine_no_icon_deformation",
   "sourceDate": "2026-12-17",
   "metricSurvey": false,
@@ -26,6 +26,7 @@
           346.625
         ]
       },
+      "code": "S1",
       "label": "Schody w centralnym atrium",
       "evidence": "ground_photo_and_directory"
     },
@@ -45,6 +46,7 @@
           340.955
         ]
       },
+      "code": "S2",
       "label": "Schody we wschodnim atrium",
       "evidence": "directory_correspondence"
     },
@@ -60,6 +62,7 @@
           306.825
         ]
       },
+      "code": "S3",
       "label": "Schody w zachodniej części",
       "evidence": "directory_correspondence"
     },
@@ -79,6 +82,7 @@
           404.315
         ]
       },
+      "code": "W1",
       "label": "Winda przy Play / Rainbow",
       "evidence": "ground_photo_and_directory"
     },
@@ -98,6 +102,7 @@
           400.665
         ]
       },
+      "code": "W2",
       "label": "Winda przy wschodnim wejściu",
       "evidence": "directory_correspondence"
     },
@@ -113,6 +118,7 @@
           288.915
         ]
       },
+      "code": "W3",
       "label": "Winda w zachodniej części",
       "evidence": "directory_correspondence"
     },
@@ -128,6 +134,7 @@
           220.355
         ]
       },
+      "code": "P1",
       "label": "Schody przy parkingu — środek",
       "evidence": "directory_correspondence"
     },
@@ -143,6 +150,7 @@
           226.415
         ]
       },
+      "code": "P2",
       "label": "Schody przy parkingu — wschód",
       "evidence": "directory_correspondence"
     },
@@ -158,6 +166,7 @@
           220.355
         ]
       },
+      "code": "W4",
       "label": "Winda przy parkingu — środek",
       "evidence": "directory_correspondence"
     },
@@ -173,6 +182,7 @@
           226.355
         ]
       },
+      "code": "W5",
       "label": "Winda przy parkingu — wschód",
       "evidence": "directory_correspondence"
     }
@@ -190,6 +200,7 @@
           2
         ],
         "label": "Schody w centralnym atrium",
+        "code": "S1",
         "evidence": "ground_photo_and_directory",
         "status": "source_position_provisional_connection"
       },
@@ -204,6 +215,7 @@
           2
         ],
         "label": "Schody we wschodnim atrium",
+        "code": "S2",
         "evidence": "directory_correspondence",
         "status": "source_position_provisional_connection"
       },
@@ -218,6 +230,7 @@
           2
         ],
         "label": "Winda przy Play / Rainbow",
+        "code": "W1",
         "evidence": "ground_photo_and_directory",
         "status": "source_position_provisional_connection"
       },
@@ -232,6 +245,7 @@
           2
         ],
         "label": "Winda przy wschodnim wejściu",
+        "code": "W2",
         "evidence": "directory_correspondence",
         "status": "source_position_provisional_connection"
       },
@@ -298,6 +312,7 @@
           2
         ],
         "label": "Schody w centralnym atrium",
+        "code": "S1",
         "evidence": "ground_photo_and_directory",
         "status": "source_position_provisional_connection"
       },
@@ -312,6 +327,7 @@
           2
         ],
         "label": "Schody we wschodnim atrium",
+        "code": "S2",
         "evidence": "directory_correspondence",
         "status": "source_position_provisional_connection"
       },
@@ -325,6 +341,7 @@
           2
         ],
         "label": "Schody w zachodniej części",
+        "code": "S3",
         "evidence": "directory_correspondence",
         "status": "source_position_provisional_connection"
       },
@@ -339,6 +356,7 @@
           2
         ],
         "label": "Winda przy Play / Rainbow",
+        "code": "W1",
         "evidence": "ground_photo_and_directory",
         "status": "source_position_provisional_connection"
       },
@@ -353,6 +371,7 @@
           2
         ],
         "label": "Winda przy wschodnim wejściu",
+        "code": "W2",
         "evidence": "directory_correspondence",
         "status": "source_position_provisional_connection"
       },
@@ -366,6 +385,7 @@
           2
         ],
         "label": "Winda w zachodniej części",
+        "code": "W3",
         "evidence": "directory_correspondence",
         "status": "source_position_provisional_connection"
       },
@@ -379,6 +399,7 @@
           2
         ],
         "label": "Schody przy parkingu — środek",
+        "code": "P1",
         "evidence": "directory_correspondence",
         "status": "source_position_provisional_connection"
       },
@@ -392,6 +413,7 @@
           2
         ],
         "label": "Schody przy parkingu — wschód",
+        "code": "P2",
         "evidence": "directory_correspondence",
         "status": "source_position_provisional_connection"
       },
@@ -405,6 +427,7 @@
           2
         ],
         "label": "Winda przy parkingu — środek",
+        "code": "W4",
         "evidence": "directory_correspondence",
         "status": "source_position_provisional_connection"
       },
@@ -418,6 +441,7 @@
           2
         ],
         "label": "Winda przy parkingu — wschód",
+        "code": "W5",
         "evidence": "directory_correspondence",
         "status": "source_position_provisional_connection"
       },
@@ -464,6 +488,7 @@
           2
         ],
         "label": "Schody w centralnym atrium",
+        "code": "S1",
         "evidence": "ground_photo_and_directory",
         "status": "source_position_provisional_connection"
       },
@@ -478,6 +503,7 @@
           2
         ],
         "label": "Schody we wschodnim atrium",
+        "code": "S2",
         "evidence": "directory_correspondence",
         "status": "source_position_provisional_connection"
       },
@@ -491,6 +517,7 @@
           2
         ],
         "label": "Schody w zachodniej części",
+        "code": "S3",
         "evidence": "directory_correspondence",
         "status": "source_position_provisional_connection"
       },
@@ -505,6 +532,7 @@
           2
         ],
         "label": "Winda przy Play / Rainbow",
+        "code": "W1",
         "evidence": "ground_photo_and_directory",
         "status": "source_position_provisional_connection"
       },
@@ -519,6 +547,7 @@
           2
         ],
         "label": "Winda przy wschodnim wejściu",
+        "code": "W2",
         "evidence": "directory_correspondence",
         "status": "source_position_provisional_connection"
       },
@@ -532,6 +561,7 @@
           2
         ],
         "label": "Winda w zachodniej części",
+        "code": "W3",
         "evidence": "directory_correspondence",
         "status": "source_position_provisional_connection"
       },
@@ -545,6 +575,7 @@
           2
         ],
         "label": "Schody przy parkingu — środek",
+        "code": "P1",
         "evidence": "directory_correspondence",
         "status": "source_position_provisional_connection"
       },
@@ -558,6 +589,7 @@
           2
         ],
         "label": "Schody przy parkingu — wschód",
+        "code": "P2",
         "evidence": "directory_correspondence",
         "status": "source_position_provisional_connection"
       },
@@ -571,6 +603,7 @@
           2
         ],
         "label": "Winda przy parkingu — środek",
+        "code": "W4",
         "evidence": "directory_correspondence",
         "status": "source_position_provisional_connection"
       },
@@ -584,6 +617,7 @@
           2
         ],
         "label": "Winda przy parkingu — wschód",
+        "code": "W5",
         "evidence": "directory_correspondence",
         "status": "source_position_provisional_connection"
       },
