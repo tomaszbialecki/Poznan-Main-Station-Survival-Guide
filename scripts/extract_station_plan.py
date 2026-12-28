@@ -4,7 +4,7 @@ import pymupdf as f
 ROOT=Path(__file__).resolve().parents[1]
 p=f.open(ROOT/'dist/station/pkp-plan.pdf')[0]
 out=ROOT/'dist/station'
-colors={'base':'#253d32','blue':'#3b6055','orange':'#a28c45','cyan':'#527968','grey':'#425c49','stairs':'#789078','red':'#8c734a','green':'#426849'}
+colors={k:('#1e2936' if k=='base' else '#8194a5' if k=='stairs' else '#435467') for k in ['base','blue','orange','cyan','grey','stairs','red','green']}
 def category(c):
  r,g,b=c
  if g>.6 and r<.6:return 'green'
@@ -35,7 +35,19 @@ for level,box in [(1,(210,170,710,500)),(2,(260,545,680,875))]:
  for d in p.get_drawings():
   r=d['rect']
   if not d['fill'] or not crop.contains(r) or r.width*r.height<180:continue
-  cat='base' if r.width*r.height>100000 else category(d['fill']);parts.append(f'<path d="{path(d)}" data-bounds="{r.x0:.2f},{r.y0:.2f},{r.width:.2f},{r.height:.2f}" fill="{colors[cat]}" stroke="#879e7b" stroke-width=".8"/>')
+  # White square backgrounds belong to pictograms, not room footprints.
+  if 17 <= r.width <= 17.6 and 17 <= r.height <= 17.6:continue
+  cat='base' if r.width*r.height>100000 else category(d['fill']);parts.append(f'<path d="{path(d)}" data-bounds="{r.x0:.2f},{r.y0:.2f},{r.width:.2f},{r.height:.2f}" fill="{colors[cat]}" stroke="#8194a5" stroke-width=".8"/>')
+ # Retain doorway leaves omitted by the old area threshold. Their exact
+ # source geometry lies immediately outside the facade; never move walls.
+ doors=[]
+ for d in p.get_drawings():
+  r=d['rect']
+  west=(220<r.x0<238 and 170<r.y0<430) if level==1 else (258<r.x0<260 and 750<r.y0<777)
+  north=640<r.x0<665 and abs(r.y1-box[1]-(5.8770751953125 if level==1 else 5.23004150390625))<.1
+  if d['fill'] and len(d['items'])==10 and 5<r.width<5.7 and 5<r.height<5.7 and (west or north):
+   doors.append(f'<path d="{path(d)}" fill="#a5b7c8"/>')
+ parts.append('<g data-station-doors="'+str(level)+'" aria-label="Drzwi według planu PKP">'+''.join(doors)+'</g>')
  svg=f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="{box[0]} {box[1]} {crop.width} {crop.height}">'+''.join(parts)+'</svg>'
  (out/f'level-{level}.svg').write_text(svg)
  print(level,len(parts))
