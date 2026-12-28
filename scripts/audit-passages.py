@@ -29,9 +29,14 @@ def mall(p):
     a,b=391.33/846,77.85/846;c,d=-18.09/200.72,90.16/200.72
     return (187.10+a*(p[0]-84.42)+c*(p[1]-205.74),314.78+b*(p[0]-84.42)+d*(p[1]-205.74))
 
+# Use the same registration as the UI; independent floor bounding boxes
+# displaced the mezzanine and made any passage check unreliable.
+station_geometry=json.loads((ROOT/'dist/station-geometry.js').read_text().split(' = ',1)[1].split(';',1)[0])
 def hall(p,z):
-    x,y,w,h=(226.33,175.88,480,313.29) if z==1 else (264.23,550.23,406.58,230.17)
-    return (537.56+13.02/w*(p[0]-x)+40.87/h*(p[1]-y),384.55-65.13/w*(p[0]-x)+8.08/h*(p[1]-y))
+    h=station_geometry['hall'];x,y=h['origin'];(a,b),(c,d)=h['axes']
+    sy=(h['lowerShopFront']-h['lowerRear'])/(h['upperShopFront']-h['upperRear']) if z==2 else 1
+    py=h['lowerRear']+sy*(p[1]-h['upperRear']) if z==2 else p[1]
+    return (537.56+a*(p[0]-x)+c*(py-y),384.55+b*(p[0]-x)+d*(py-y))
 
 layout=json.loads((ROOT/'dist/avenida/layout.json').read_text()); units={z:[] for z in range(3)}
 for z in range(3):

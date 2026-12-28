@@ -26,7 +26,7 @@ function findRoute(start,end){return computeRoute(start,end,verifiedEdges)}
 function computeRoute(start,end,allowedEdges){const dist={[start]:0},prev={},pending=new Set(Object.keys(nodes));while(pending.size){const at=[...pending].sort((a,b)=>(dist[a]??Infinity)-(dist[b]??Infinity))[0];if(!Number.isFinite(dist[at]))return [];pending.delete(at);if(at===end){const out=[end];while(prev[out[0]])out.unshift(prev[out[0]]);return out}for(const [a,b]of allowedEdges){const next=a===at?b:b===at?a:null;if(!next||!pending.has(next))continue;const A=nodes[at],B=nodes[next],d=dist[at]+Math.hypot(A.x-B.x,A.y-B.y)+(A.z!==B.z?20:0);if(d<(dist[next]??Infinity)){dist[next]=d;prev[next]=at}}}return []}
 const txt=(x,y,t,size=12,color='#adbac7',extra='')=>`<text x="${x}" y="${y}" fill="${color}" font-size="${size}" ${extra}>${t}</text>`;
 const pts=p=>p.map(v=>v.join(',')).join(' ');
-const line=(p,color,width,extra='')=>`<polyline points="${pts(p)}" fill="none" stroke="${color}" stroke-width="${width}" stroke-linecap="round" stroke-linejoin="round" ${extra}/>`;
+const line=(p,color,width,extra='')=>`<polyline points="${pts(p)}" fill="none" stroke="${color}" stroke-width="${width}" ${extra.includes('stroke-linecap=')?'':'stroke-linecap="round"'} stroke-linejoin="round" ${extra}/>`;
 function stairs(st){let out='';for(let j=1;j<st.points.length;j++){const a=st.points[j-1],b=st.points[j],dx=b[0]-a[0],dy=b[1]-a[1],len=Math.hypot(dx,dy);if(!len)continue;out+=line([a,b],'#1e2936',8);const count=Math.max(3,Math.round(len/2));for(let k=0;k<=count;k++){const f=k/count,x=a[0]+dx*f,y=a[1]+dy*f;out+=line([[x-dy/len*3,y+dx/len*3],[x+dy/len*3,y-dx/len*3]],'#c3ced8',.9)}}return `<g class="stair" data-stair="${st.osmId}"><title>${english?'Stairs':'Schody'} ${st.levels.join(' ↔ ')}</title>${out}</g>`}
 function render(){let s=`<defs><pattern id="grid" width="25" height="25" patternUnits="userSpaceOnUse"><path d="M25 0H0V25" fill="none" stroke="#536579" stroke-opacity=".10"/></pattern><filter id="shadow"><feDropShadow dx="0" dy="4" stdDeviation="3" flood-opacity=".18"/></filter></defs><rect width="1050" height="720" fill="url(#grid)"/><g transform="translate(${pan[0]} ${pan[1]}) translate(525 360) scale(${zoom}) translate(-525 -360)">`;
 // All outlines share one metric projection. North points right, east down.
@@ -39,8 +39,8 @@ if(level===0||level===-1){for(const p of STATION.platforms){const chosen=$('#des
 for(const t of STATION.tunnels)s+=line(t.points,level===-1?'#151d27':'#9aabba',level===-1?11:2,level===-1?'':'opacity=".45" stroke-dasharray="3 4"');
 if(level===-1)for(const t of STATION.tunnels)s+=line(t.points,'#b8d5df',7,'data-layer="active-tunnel"');
 s+='<g data-layer="bridge" aria-label="'+(english?'Dworcowy Bridge · level +1':'Most Dworcowy · poziom +1')+'">';
-for(const b of STATION.bridge){
- if(level===1)s+=line(b.points,'#101820',15)+line(b.points,'#8299a6',11)+line(b.points,'#30424e',9)+line(b.points,'#8ba2b0',.6,'stroke-dasharray="4 5"');
+for(const b of STATION_GEOMETRY.roads){
+ if(level===1)s+=line(b.points,'#101820',15,'stroke-linecap="butt"')+line(b.points,'#8299a6',11,'stroke-linecap="butt"')+line(b.points,'#30424e',9,'stroke-linecap="butt"')+line(b.points,'#8ba2b0',.6,'stroke-dasharray="4 5" stroke-linecap="butt"');
  else s+=line(b.points,'#536579',1,'opacity=".16" stroke-dasharray="3 5"');
 }s+='</g>';
 if(level===1){const h=nodes.hall;s+=`<circle cx="${h.x}" cy="${h.y}" r="5" fill="#f0c46a"/>`;}
