@@ -44,3 +44,5 @@ main{height:calc(100vh - 100px);min-height:720px}aside{overflow-y:auto;scrollbar
 .facility[role="button"]{cursor:pointer}.facility[role="button"]:hover>rect,.facility[role="button"]:focus>rect{stroke:#e6c96f;stroke-width:2}.core-levels{display:flex;flex-wrap:wrap;gap:.45rem;margin-top:.7rem}.core-levels button{padding:.65rem .8rem;border:1px solid #71869b;border-radius:.4rem;background:#263443;color:#eef2f5;cursor:pointer}.core-levels button:disabled{opacity:.5;cursor:default}.mall-portal{pointer-events:none}
 
 .facility.core-selected>rect{stroke:#e6c96f;stroke-width:2.5}
+
+.mall-shop{stroke:#8194a5;stroke-width:.65}
