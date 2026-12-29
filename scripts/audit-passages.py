@@ -31,7 +31,7 @@ def mall(p):
 
 # Use the same registration as the UI; independent floor bounding boxes
 # displaced the mezzanine and made any passage check unreliable.
-station_geometry=json.loads((ROOT/'dist/station-geometry.js').read_text().split(' = ',1)[1].split(';',1)[0])
+station_geometry=json.JSONDecoder().raw_decode((ROOT/'dist/station-geometry.js').read_text().split(' = ',1)[1])[0]
 def hall(p,z):
     h=station_geometry['hall'];x,y=h['origin'];(a,b),(c,d)=h['axes']
     sy=(h['lowerShopFront']-h['lowerRear'])/(h['upperShopFront']-h['upperRear']) if z==2 else 1
